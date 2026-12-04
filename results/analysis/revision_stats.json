@@ -1,0 +1,58 @@
+{
+ "H5_equivalence": {
+  "mean_abs_diff": 0.11659028500000002,
+  "ci95": [
+   0.08497817368749998,
+   0.16414054768750017
+  ],
+  "margin": 0.2,
+  "upper_ci_below_margin": true
+ },
+ "H1_all_pairs": {
+  "p_one_sided": {
+   "mobilenet_v3_small/gradcam": 0.05994158427485178,
+   "mobilenet_v3_small/gradcampp": 0.33908988268513296,
+   "mobilenet_v3_small/ig": 2.9933990667190788e-27,
+   "mobilenet_v3_small/occlusion": 3.6144322076435866e-09,
+   "resnet18/gradcam": 1.2283808066057605e-06,
+   "resnet18/gradcampp": 2.8932488290245087e-25,
+   "resnet18/ig": 1.1032135779131549e-21,
+   "resnet18/occlusion": 1.1929613348056395e-12
+  },
+  "p_holm": {
+   "mobilenet_v3_small/ig": 2.394719253375263e-26,
+   "resnet18/gradcampp": 2.025274180317156e-24,
+   "resnet18/ig": 6.619281467478929e-21,
+   "resnet18/occlusion": 5.964806674028197e-12,
+   "mobilenet_v3_small/occlusion": 1.4457728830574346e-08,
+   "resnet18/gradcam": 3.6851424198172812e-06,
+   "mobilenet_v3_small/gradcam": 0.11988316854970356,
+   "mobilenet_v3_small/gradcampp": 0.33908988268513296
+  },
+  "max_p_holm": 0.33908988268513296
+ },
+ "A2_sign_test": {
+  "up": 13,
+  "down": 1,
+  "ties": 1,
+  "p_ties_dropped": 0.0018310546875,
+  "p_ties_as_failures": 0.00738525390625
+ },
+ "eligibility": {
+  "n_test": 220,
+  "a_eq_0": 0,
+  "a_eq_1": 1,
+  "a_gt_0.98": 4,
+  "zero_sum_maps_over_5_seeds": {
+   "mobilenet_v3_small/gradcam": 0,
+   "mobilenet_v3_small/gradcampp": 0,
+   "mobilenet_v3_small/ig": 0,
+   "mobilenet_v3_small/occlusion": 1,
+   "resnet18/gradcam": 0,
+   "resnet18/gradcampp": 0,
+   "resnet18/ig": 0,
+   "resnet18/occlusion": 0
+  },
+  "a_index_leaf_frac_gt_0.98": 4
+ }
+}

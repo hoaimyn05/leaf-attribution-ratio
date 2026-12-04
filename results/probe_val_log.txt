@@ -1,0 +1,15 @@
+DONE probe val base mobilenet_v3_small s1 acc 0.606 27s device cuda
+DONE probe val base mobilenet_v3_small s2 acc 0.623 24s device cuda
+DONE probe val base mobilenet_v3_small s3 acc 0.615 25s device cuda
+DONE probe val base mobilenet_v3_small s4 acc 0.632 24s device cuda
+DONE probe val base resnet18 s0 acc 0.680 46s device cuda
+DONE probe val base resnet18 s1 acc 0.684 44s device cuda
+DONE probe val base resnet18 s2 acc 0.697 45s device cuda
+DONE probe val base resnet18 s3 acc 0.693 46s device cuda
+DONE probe val base resnet18 s4 acc 0.675 46s device cuda
+DONE probe val base efficientnet_b0 s0 acc 0.719 195s device cuda
+DONE probe val base efficientnet_b0 s1 acc 0.697 194s device cuda
+DONE probe val base efficientnet_b0 s2 acc 0.723 218s device cuda
+DONE probe val base efficientnet_b0 s3 acc 0.710 199s device cuda
+DONE probe val base efficientnet_b0 s4 acc 0.719 199s device cuda
+finished

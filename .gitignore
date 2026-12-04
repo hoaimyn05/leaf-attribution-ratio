@@ -1,0 +1,16 @@
+.venv/
+data/
+__pycache__/
+*.pt
+*.npy
+*.npz
+!results/probe/tapes_*.npz
+results/probe/bg_bank.npz
+error_coding/cases/
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.out
+paper/*.zip
+*.docx
+email_late_submission.md

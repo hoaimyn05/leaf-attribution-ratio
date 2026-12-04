@@ -1,0 +1,14 @@
+DONE leafrm mobilenet_v3_small s2 val 0.359@17 test 0.273 300.6s
+DONE leafrm resnet18 s0 val 0.381@20 test 0.268 266.8s
+DONE leafrm resnet18 s3 val 0.394@30 test 0.286 248.0s
+DONE bgrm mobilenet_v3_small s1 val 0.623@18 test 0.609 236.1s
+DONE bgrm mobilenet_v3_small s4 val 0.597@20 test 0.609 220.9s
+DONE bgrm resnet18 s2 val 0.675@20 test 0.655 282.7s
+DONE geom mobilenet_v3_small s0 val 0.186@11 test 0.123 306.5s
+DONE geom mobilenet_v3_small s3 val 0.190@20 test 0.136 231.0s
+DONE geom resnet18 s1 val 0.190@7 test 0.127 249.7s
+DONE geom resnet18 s4 val 0.190@6 test 0.082 387.4s
+DONE base efficientnet_b0 s2 val 0.723@20 test 0.709 1340.5s
+DONE paste efficientnet_b0 s0 val 0.736@19 test 0.718 3058.6s
+DONE paste efficientnet_b0 s3 val 0.727@19 test 0.677 2366.9s
+worker finished

@@ -1,0 +1,21 @@
+DONE attrib base mobilenet_v3_small s0 acc 0.555 221s device cuda
+DONE attrib base mobilenet_v3_small s1 acc 0.591 225s device cuda
+DONE attrib base mobilenet_v3_small s2 acc 0.568 251s device cuda
+DONE attrib base mobilenet_v3_small s3 acc 0.618 287s device cuda
+DONE attrib base mobilenet_v3_small s4 acc 0.586 285s device cuda
+DONE attrib base resnet18 s0 acc 0.600 351s device cuda
+DONE attrib base resnet18 s1 acc 0.623 300s device cuda
+DONE attrib base resnet18 s2 acc 0.655 266s device cuda
+DONE attrib base resnet18 s3 acc 0.632 269s device cuda
+DONE attrib base resnet18 s4 acc 0.632 269s device cuda
+DONE attrib paste mobilenet_v3_small s0 acc 0.600 16s device cuda
+DONE attrib paste mobilenet_v3_small s1 acc 0.618 14s device cuda
+DONE attrib paste mobilenet_v3_small s2 acc 0.636 13s device cuda
+DONE attrib paste mobilenet_v3_small s3 acc 0.632 13s device cuda
+DONE attrib paste mobilenet_v3_small s4 acc 0.609 16s device cuda
+DONE attrib paste resnet18 s0 acc 0.645 53s device cuda
+DONE attrib paste resnet18 s1 acc 0.614 49s device cuda
+DONE attrib paste resnet18 s2 acc 0.641 51s device cuda
+DONE attrib paste resnet18 s3 acc 0.641 51s device cuda
+DONE attrib paste resnet18 s4 acc 0.618 33s device cuda
+finished

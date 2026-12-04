@@ -1,0 +1,22 @@
+{
+ "protocol": "C",
+ "locked_at_local": "2026-12-05T05:03:43+07:00",
+ "note": "SHA-256 protects integrity; the timestamp evidence is the git commit/tag protocol-c-lock.",
+ "sha256": {
+  "PROTOCOL_C.md": "d031a97d0ab60ff7e22bdd10eae3a55c4ec6ea0d2fb7adc977c6523d7def4423",
+  "preregistration_external.md": "7fa947b7f05b8a17de087fd29c812cb5035a8be770626a5f66dedd1ee8da1867",
+  "PREREGISTRATION.md": "3bab562887f2e40857796395ebdae2af486a396b5c40d59f9aae6f05672f39f8",
+  "PREREGISTRATION_ADDENDUM.md": "7f0349be61c3217936f4b2f037ad1516e9cd77cbdfeec0c1eceaccac1f332bc4",
+  "code/probe.py": "05be112b0e92c84acc62814e71a35c8226a2039effa9600fc6f066637a7c2ff2",
+  "code/swaplib.py": "e3497ee66d0d950ffc7fa537a833dfa5abe413f8a10254386bdf53f191125049",
+  "code/analyze_c.py": "f775d77fa5be0f206921f7fd2cd9c104110b52fb4e989bacb8a8222db5090348",
+  "code/analyze_p11.py": "f65ee83d67604f9240276b3578345428484d220370eda9bf6446b8be49b23f4c",
+  "code/roadsens.py": "3cb1af06d8c76389679237d96c248400c07d56d5556b8dc8d8ccc0650d0fe5d7",
+  "code/train.py": "5d7aca2d697a800b2ab7dbeb58bf79c8946f755813422f72935a9d1054953348",
+  "code/attrib_lib.py": "e08de2604e59a755555ab56609efbf05052005c1b6bf06a28528b706cabdeef2",
+  "code/common.py": "60ed2938e5415bb3de49a728c65960da26242014ea733ec41db6a1e73796e97b",
+  "results/analysis/protocolC_val_fit.json": "f9bc2b4a9e7b935fa9afb07a8caab48dac8ab747ea0b1c01b84d8dcef8ad0465",
+  "results/probe/tapes_test.npz": "5f3d54ebaeb522050b60c546a20ce161cb888a5d2cf98003e665ab1f1a16d227",
+  "results/probe/bg_bank.npz": "a7d06c45db5c958d011c239f9e1776f2d0732771a91a8cbc603f0f0713240d02"
+ }
+}

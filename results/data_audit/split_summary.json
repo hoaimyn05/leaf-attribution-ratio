@@ -1,0 +1,18 @@
+{
+ "roles": {
+  "train": 2085,
+  "val": 231,
+  "test": 220,
+  "test_dup_excluded": 16
+ },
+ "test_dup_of_train": 16,
+ "train_near_duplicate_pairs": 68,
+ "leaf_frac_median_all": 0.511138916015625,
+ "leaf_frac_quartiles_test": [
+  0.41931915283203125,
+  0.5930023193359375,
+  0.7560081481933594
+ ],
+ "E_ceiling_median_test (1/leaf_frac)": 1.6863526256405041,
+ "share_test_leaf_frac_over_0.667 (E ceiling < 1.5)": 0.38636363636363635
+}
