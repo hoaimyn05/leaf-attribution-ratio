@@ -30,3 +30,29 @@
    three training jobs filled GPU memory and made no visible progress after 47 minutes; it was
    stopped and restarted once memory was free (`code/attrib_queue3.sh`). No output had been written,
    so nothing was discarded. Device unchanged (cuda).
+10. **Revision (2026-12-05), protocol C.** Following the revision plan (items P01–P12), `PROTOCOL_C.md`
+    was written after a validation-split pilot and locked (`LOCK.json`, git tag `protocol-c-lock`)
+    before any protocol-C quantity was computed on the test split. The test images were already used
+    for H1–H5 and A1–A4, so protocol C is held out from fitting but is not fresh-data confirmation.
+11. **Protocol C run order.** The first test-split probe of EfficientNet-B0 ran while GPU memory was
+    full (two training jobs plus an unrelated process) and was stopped before writing output; it was
+    rerun after training (`code/chainC.sh`). No output was discarded and nothing in the analysis changed.
+12. **Reporting changes from the revision plan (no threshold changed).** H1 is additionally reported
+    for all eight pairs with Holm correction; H5 is additionally reported with a bootstrap CI against
+    the 0.2 margin; the H4 pooled Fisher test is flagged as anti-conservative; the A2 sign test is
+    reported with ties dropped and with ties counted as failures; the A3 target is renamed
+    "leaf-removal prediction retention" and its interpretation narrowed. The proposal's two-coder
+    error analysis was not performed; the paper no longer has a section on it.
+13. **Session interruption (2026-12-05/06).** The machine session ended while P11 training and the
+    protocol-C probes were running. `cutmix_resnet18_s3` (partial checkpoint, no manifest) and
+    `cutmix_resnet18_s4` (not started) were retrained from scratch with the same seeds and recipe; the
+    remaining probes and ROAD-sensitivity runs were started afresh. Completed runs were kept as they were.
+14. **Protocol C eligibility smaller than expected (found after unblinding the test split).** The locked
+    rule drops an image from every run if any score is undefined in any run. The random-initialisation
+    Grad-CAM baseline (`rand_Enorm`) gives an all-zero map for 38–44 test images in each ResNet-18 run
+    (zero map after ReLU, so `E_norm` is undefined), which the pilot on the validation split did not
+    reveal as a large loss. The confirmatory analysis therefore uses 160 of 220 test images, as locked.
+    A post-lock sensitivity analysis (`SENS=1 python analyze_c.py test`, output
+    `protocolC_test_sens.json`) sets an all-zero random map to `E_norm = 0` (a uniform map, which has
+    `E_norm = 0` by definition), leaving 216 eligible images; it is labelled exploratory in the paper.
+    The confirmatory verdicts are taken only from the locked analysis.

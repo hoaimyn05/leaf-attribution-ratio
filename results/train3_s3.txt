@@ -1,0 +1,1 @@
+DONE cutmix resnet18 s3 val 0.706@20 test 0.605 1207.2s

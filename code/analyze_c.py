@@ -35,6 +35,8 @@ for m in M3:
     for s in SEEDS:
         d = pd.read_csv(os.path.join(RES, "runs", f"base_{m}_s{s}", f"probe_{split}.csv"))
         d["a2"] = d.a ** 2
+        if os.environ.get("SENS") == "1":   # post-lock sensitivity: zero random-network map = uniform map
+            d.loc[d.rand_Enorm.isna() & (d.a <= 0.98), "rand_Enorm"] = 0.0
         d["elig"] = (d.a <= 0.98) & d[SINGLE].notna().all(1) & d.diff_flip.notna()
         R[m, s] = d
 idx0 = R[M3[0], 0].idx.to_numpy()
@@ -152,7 +154,7 @@ for m in M3:
         pd.DataFrame({"e": d.gradcam_Enorm.rank(), "y": d.diff_dp.rank(), "a": d.a.rank()}).dropna().pipe(
             lambda z: np.corrcoef(z.e - np.polyval(np.polyfit(z.a, z.e, 1), z.a), z.y - np.polyval(np.polyfit(z.a, z.y, 1), z.a))[0, 1]))
 out["P08_descriptive"] = desc
-json.dump(out, open(os.path.join(OUT, f"protocolC_{split}.json"), "w"), indent=1)
+json.dump(out, open(os.path.join(OUT, f"protocolC_{split}{'_sens' if os.environ.get('SENS') == '1' else ''}.json"), "w"), indent=1)
 for t in TARGETS:
     r = out[t]
     print(t, "prev", round(r["prevalence"], 3), "| AUROC En/E/a/base/base+En:",

@@ -1,0 +1,178 @@
+{
+ "mobilenet_v3_small": {
+  "main (imputation, correct)": {
+   "scores": {
+    "gradcam": 0.20944941994262292,
+    "gradcampp": 0.18538078470327868,
+    "ig": 0.02699092076803279,
+    "occlusion": 0.12496476721639345,
+    "random": -0.0031499464425409833,
+    "ig_blur": 0.13639568031262297
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "imputation, all images": {
+   "scores": {
+    "gradcam": 0.18092956524545456,
+    "gradcampp": 0.1525007464539091,
+    "ig": 0.022603089176363635,
+    "occlusion": 0.1191823734559091,
+    "random": -0.0011084818088181812,
+    "ig_blur": 0.10548157884336365
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "mean fill, correct": {
+   "scores": {
+    "gradcam": 0.20442893293196718,
+    "gradcampp": 0.17642167795819672,
+    "ig": 0.04508535963442623,
+    "occlusion": 0.14180781252295085,
+    "random": 0.000984063276704918
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "imputation, low levels 10-50%": {
+   "scores": {
+    "gradcam": 0.24588779069439892,
+    "gradcampp": 0.21722833243620218,
+    "ig": 0.031464223565846994,
+    "occlusion": 0.17269272313874318,
+    "random": -0.0020552505270491797,
+    "ig_blur": 0.13097272144631147
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "imputation, high levels 50-90%": {
+   "scores": {
+    "gradcam": 0.20607968036352461,
+    "gradcampp": 0.18520409175505467,
+    "ig": 0.029773753284918037,
+    "occlusion": 0.091399390155,
+    "random": -0.004535025017663932,
+    "ig_blur": 0.16732467365114756
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "ig_blur_Enorm_median_correct": 0.43598554,
+  "ig_zero_Enorm_median_correct": 0.09756113699999999
+ },
+ "resnet18": {
+  "main (imputation, correct)": {
+   "scores": {
+    "gradcam": 0.19384231737045457,
+    "gradcampp": 0.18454603207954545,
+    "ig": 0.08828242281136363,
+    "occlusion": 0.11760234953333333,
+    "random": 0.0023658428294545462,
+    "ig_blur": 0.16796021344924242
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "imputation, all images": {
+   "scores": {
+    "gradcam": 0.16404941969500003,
+    "gradcampp": 0.15087693811929548,
+    "ig": 0.06966221059772727,
+    "occlusion": 0.10977336715181817,
+    "random": 0.002006810610809091,
+    "ig_blur": 0.13366794915409091
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "mean fill, correct": {
+   "scores": {
+    "gradcam": 0.18801811554545453,
+    "gradcampp": 0.18098438886590912,
+    "ig": 0.0663318868280303,
+    "occlusion": 0.10079594343204544,
+    "random": 0.00034699344894696975
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "imputation, low levels 10-50%": {
+   "scores": {
+    "gradcam": 0.20617597125404044,
+    "gradcampp": 0.19648823257651515,
+    "ig": 0.07519767576729797,
+    "occlusion": 0.16290392680164142,
+    "random": 0.002367827420833334,
+    "ig_blur": 0.15870126079974747
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "occlusion",
+    "ig"
+   ],
+   "kendall_tau_vs_main": 1.0
+  },
+  "imputation, high levels 50-90%": {
+   "scores": {
+    "gradcam": 0.21033757244154042,
+    "gradcampp": 0.2001164150419192,
+    "ig": 0.11634154451343433,
+    "occlusion": 0.09098505322904042,
+    "random": 0.0027897059573232315,
+    "ig_blur": 0.2026394791791667
+   },
+   "ranking": [
+    "gradcam",
+    "gradcampp",
+    "ig",
+    "occlusion"
+   ],
+   "kendall_tau_vs_main": 0.6666666666666669
+  },
+  "ig_blur_Enorm_median_correct": 0.54703162,
+  "ig_zero_Enorm_median_correct": 0.284134265
+ }
+}

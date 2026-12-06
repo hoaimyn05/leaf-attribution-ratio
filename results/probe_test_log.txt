@@ -1,0 +1,27 @@
+DONE probe test base mobilenet_v3_small s0 acc 0.555 47s device cuda
+DONE probe test base mobilenet_v3_small s1 acc 0.591 152s device cuda
+DONE probe test base mobilenet_v3_small s2 acc 0.568 40s device cuda
+DONE probe test base mobilenet_v3_small s3 acc 0.618 35s device cuda
+DONE probe test base mobilenet_v3_small s4 acc 0.586 78s device cuda
+DONE probe test base resnet18 s0 acc 0.600 88s device cuda
+DONE probe test base resnet18 s1 acc 0.623 309s device cuda
+DONE probe test base resnet18 s2 acc 0.655 321s device cuda
+DONE probe test base resnet18 s3 acc 0.632 79s device cuda
+DONE probe test base resnet18 s4 acc 0.632 94s device cuda
+DONE probe test paste mobilenet_v3_small s0 acc 0.600 41s device cuda
+DONE probe test paste mobilenet_v3_small s1 acc 0.618 41s device cuda
+DONE probe test paste mobilenet_v3_small s2 acc 0.636 41s device cuda
+DONE probe test paste mobilenet_v3_small s3 acc 0.632 41s device cuda
+DONE probe test paste mobilenet_v3_small s4 acc 0.609 40s device cuda
+DONE probe test paste resnet18 s0 acc 0.645 75s device cuda
+DONE probe test paste resnet18 s1 acc 0.614 66s device cuda
+DONE probe test paste resnet18 s2 acc 0.641 67s device cuda
+DONE probe test paste resnet18 s3 acc 0.641 67s device cuda
+DONE probe test paste resnet18 s4 acc 0.618 65s device cuda
+finished
+      0 [main] bash 9429 dofork: child -1 - forked process 12192 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+./chainC.sh: fork: retry: Resource temporarily unavailable
+1009501 [main] bash 9429 dofork: child -1 - forked process 34040 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+./chainC.sh: fork: retry: Resource temporarily unavailable
+3017879 [main] bash 9429 dofork: child -1 - forked process 35084 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+./chainC.sh: fork: retry: Resource temporarily unavailable

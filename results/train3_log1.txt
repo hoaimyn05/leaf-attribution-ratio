@@ -1,0 +1,10 @@
+DONE shapepaste mobilenet_v3_small s1 val 0.662@24 test 0.632 713.4s
+DONE shapepaste mobilenet_v3_small s3 val 0.667@24 test 0.605 625.9s
+DONE shapepaste resnet18 s0 val 0.667@24 test 0.632 857.4s
+DONE shapepaste resnet18 s2 val 0.697@22 test 0.623 702.4s
+DONE shapepaste resnet18 s4 val 0.684@24 test 0.614 402.9s
+DONE cutmix mobilenet_v3_small s1 val 0.649@20 test 0.573 246.7s
+DONE cutmix mobilenet_v3_small s3 val 0.628@16 test 0.591 204.5s
+DONE cutmix resnet18 s0 val 0.680@17 test 0.636 197.8s
+DONE cutmix resnet18 s2 val 0.680@22 test 0.641 200.1s
+worker finished

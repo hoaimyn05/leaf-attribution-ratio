@@ -1,0 +1,31 @@
+DONE probe test base efficientnet_b0 s0 acc 0.641 186s device cuda
+DONE probe test base efficientnet_b0 s1 acc 0.659 188s device cuda
+DONE probe test base efficientnet_b0 s2 acc 0.709 188s device cuda
+DONE probe test base efficientnet_b0 s3 acc 0.623 187s device cuda
+DONE probe test base efficientnet_b0 s4 acc 0.691 187s device cuda
+finished
+DONE probe test shapepaste mobilenet_v3_small s0 acc 0.609 25s device cuda
+DONE probe test shapepaste mobilenet_v3_small s1 acc 0.627 25s device cuda
+DONE probe test shapepaste mobilenet_v3_small s2 acc 0.577 24s device cuda
+DONE probe test shapepaste mobilenet_v3_small s3 acc 0.609 24s device cuda
+DONE probe test shapepaste mobilenet_v3_small s4 acc 0.609 24s device cuda
+DONE probe test shapepaste resnet18 s0 acc 0.632 52s device cuda
+DONE probe test shapepaste resnet18 s1 acc 0.623 52s device cuda
+DONE probe test shapepaste resnet18 s2 acc 0.623 51s device cuda
+DONE probe test shapepaste resnet18 s3 acc 0.641 52s device cuda
+DONE probe test shapepaste resnet18 s4 acc 0.614 51s device cuda
+finished
+DONE probe test cutmix mobilenet_v3_small s0 acc 0.609 24s device cuda
+DONE probe test cutmix mobilenet_v3_small s1 acc 0.568 24s device cuda
+DONE probe test cutmix mobilenet_v3_small s2 acc 0.636 24s device cuda
+DONE probe test cutmix mobilenet_v3_small s3 acc 0.591 24s device cuda
+DONE probe test cutmix mobilenet_v3_small s4 acc 0.595 23s device cuda
+DONE probe test cutmix resnet18 s0 acc 0.636 51s device cuda
+DONE probe test cutmix resnet18 s1 acc 0.582 66s device cuda
+DONE probe test cutmix resnet18 s2 acc 0.641 70s device cuda
+DONE probe test cutmix resnet18 s3 acc 0.605 69s device cuda
+DONE probe test cutmix resnet18 s4 acc 0.645 71s device cuda
+finished
+DONE roadsens mobilenet_v3_small device cuda
+DONE roadsens resnet18 device cuda
+chain-done
