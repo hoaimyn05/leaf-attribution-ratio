@@ -1,6 +1,6 @@
 # Revision change log (PlantDoc paper)
 
-Follows the revision plan `Ke_hoach_hoan_thien_hai_paper.docx`, PlantDoc part, items P01–P12.
+Follows the revision plan for this paper, items P01–P12.
 Status: **done** = carried out and in the manuscript; **not run** = protocol written, needs people or
 data we do not have. Every endpoint is reported whatever its outcome; deviations are in
 `results/DEVIATIONS.md` (items 10–14 belong to this revision).
