@@ -1,5 +1,5 @@
 """P10 secondary endpoints on FieldPlant: accuracy of the 27-way prediction and with the argmax
-restricted to the six mapped classes, LRR rate and swap flip rate per architecture (mean over seeds).
+restricted to the mapped classes, LRR rate and swap flip rate per architecture (mean over seeds).
 Writes results/analysis/P10_secondary.json."""
 import json
 import os

@@ -50,7 +50,7 @@ Preparation: `code/ext_prep.py` (mapping and inclusion rules above); probing: `c
   A contrast replicates when its CI lower bound is above 0. Verdicts use the locked eligibility rule.
 - **Secondary (reported whatever the outcome):** the same contrasts with an all-zero random-network
   map counted as uniform (deviation 14 sensitivity rule); top-1 accuracy of the 27-way prediction and
-  accuracy with the argmax restricted to the six mapped classes; LRR rate and mean swap flip rate per
+  accuracy with the argmax restricted to the mapped classes; LRR rate and mean swap flip rate per
   architecture; AUROC of each single score.
 - If a target has fewer than 10 positives per run on average, its contrasts are reported but marked
   underpowered and no verdict is drawn.
@@ -60,3 +60,24 @@ Low accuracy under domain shift is expected and is not a failure of C1–C4: LRR
 relative to the model's own prediction. A replication of C1 on FieldPlant would support the claim on a
 second field dataset; a failure would limit it to PlantDoc. C4 decides, as before, whether E_norm adds
 anything to leaf area for background swaps.
+
+## Amendment 1 (2026-12-07, after reading the label strings, before any image was shown to a model)
+The class names in the exported XML files differ from the class list shown on the Roboflow page: the
+export uses PlantDoc-style names. Applying the mapping above matched only 13 images, all
+`tomato_healthy`. What was seen before this amendment: the per-label image counts printed by
+`ext_prep.py` (`results/data_audit_ext/summary.json`, first run); no image was viewed and no
+prediction was made. The mapping is re-keyed on the export's names with the same rule (only
+unambiguous one-to-one counterparts):
+
+| Export label | PlantDoc class |
+|---|---|
+| corn_leaf_blight | Corn leaf blight |
+| corn_rust_leaf | Corn rust leaf |
+| corn_gray_leaf_spot | Corn Gray leaf spot |
+| tomato_healthy | Tomato leaf |
+| tomato_leaf_mosaic_virus | Tomato leaf mosaic virus |
+| tomato_leaf_yellow_virus | Tomato leaf yellow virus |
+
+Dropped: `tomato_blight_leaf` (does not say early or late blight; PlantDoc has both), `corn_healthy`
+(no PlantDoc counterpart) and every other label. Everything else in this protocol is unchanged. The
+class balance is now dominated by corn leaf blight; per-class counts are reported.

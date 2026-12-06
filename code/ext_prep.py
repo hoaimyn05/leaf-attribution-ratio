@@ -17,8 +17,9 @@ DST = os.path.join(ROOT, "data", "external", "fieldplant")
 CACHE = os.path.join(ROOT, "data", "cache_ext")
 AUD = os.path.join(ROOT, "results", "data_audit_ext")
 S = 256
-MAP = {"corn_blight": "Corn leaf blight", "corn_rust": "Corn rust leaf", "corn_cercosporiose": "Corn Gray leaf spot",
-       "tomato_healthy": "Tomato leaf", "tomato_mosaic": "Tomato leaf mosaic virus", "tomato_mildiou": "Tomato leaf late blight"}
+MAP = {"corn_leaf_blight": "Corn leaf blight", "corn_rust_leaf": "Corn rust leaf", "corn_gray_leaf_spot": "Corn Gray leaf spot",
+       "tomato_healthy": "Tomato leaf", "tomato_leaf_mosaic_virus": "Tomato leaf mosaic virus",
+       "tomato_leaf_yellow_virus": "Tomato leaf yellow virus"}   # Amendment 1 of PROTOCOL_P10.md
 
 
 def key(name):
