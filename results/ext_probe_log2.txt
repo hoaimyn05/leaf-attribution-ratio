@@ -1,0 +1,1 @@
+DONE probe ext base efficientnet_b0 s4 acc 0.805 26933s device cuda

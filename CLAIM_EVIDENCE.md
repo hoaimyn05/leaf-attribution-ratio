@@ -4,7 +4,8 @@ Status: **supported** = the decision rule fixed in advance is met; **failed** = 
 **descriptive** = no decision rule. Test split = 220 de-duplicated PlantDoc test images, already used for
 H1–H5 before the addendum and protocol C (not fresh data). CIs are 95% percentile bootstrap over images.
 Sources: `results/analysis/results.json`, `revision_stats.json`, `addendum.json`, `protocolC_test.json`,
-`protocolC_test_sens.json`, `protocolC_P11.json`, `protocolC_P12.json`.
+`protocolC_test_sens.json`, `protocolC_P11.json`, `protocolC_P12.json`, `protocolC_ext.json`,
+`protocolC_ext_sens.json`, `P10_secondary.json`. FieldPlant = external set of 1,213 images (P10).
 
 | # | Claim in the paper | Endpoint | Data scope | Estimate | 95% CI | Status | Section |
 |---|---|---|---|---|---|---|---|
@@ -31,6 +32,12 @@ Sources: `results/analysis/results.json`, `revision_stats.json`, `addendum.json`
 | 21 | Leaf-paste does not change leaf-removal retention | paste − base, LRR rate | same | −0.3 points | [−2.4, 1.8] | descriptive | 5.8 |
 | 22 | The ROAD method order is robust to fill, image set and levels | Kendall τ vs main order | seed-0 Mob/Res | τ = 1 except 0.67 (Res, high levels) | — | descriptive | 5.8, 6 |
 | 23 | IG's low rank is a property of its baseline | ROAD and median E_norm, blurred vs mean baseline | seed-0 Mob/Res | ROAD 0.027→0.136, 0.088→0.168 | — | descriptive | 5.8 |
+| 24 | C1 replicates on external field data | ΔAUROC LRR (base+E_norm − base) | FieldPlant, 112 eligible, 15 runs | +0.083 | [0.041, 0.133] | supported (P10, locked) | 5.8 |
+| 25 | C2 replicates | ΔAUROC SWAP (base+E_norm − base) | same | +0.021 | [0.006, 0.036] | supported (small) | 5.8 |
+| 26 | C3 replicates | ΔAUROC SWAP (E_norm − E) | same | +0.275 | [0.171, 0.377] | supported | 5.8 |
+| 27 | C4 on external data | ΔAUROC SWAP (E_norm − area) | same | −0.024 | [−0.082, 0.031] | **failed** | 5.8 |
+| 28 | Same verdicts when a zero random map counts as uniform | C1–C4 | FieldPlant, 1,184 | C1 +0.073, C2 +0.014, C3 +0.254, C4 −0.017 | C4 [−0.036, 0.003] | descriptive (preregistered secondary) | 5.8 |
+| 29 | Accuracy under domain shift | top-1, 27-way / six mapped classes | FieldPlant, 1,213 | 76.9/78.6/80.6% ; 83.1–85.3% | — | descriptive (majority rate 87%) | 5.8 |
 
 ## Claims removed in this revision
 - "E_norm detects background-dependent predictions" (C4 failed; the LRR target measures retention, not reliance).
@@ -40,5 +47,5 @@ Sources: `results/analysis/results.json`, `revision_stats.json`, `addendum.json`
 - Leaf/box focus is not described as lesion focus.
 
 ## Not run
-- P09 independent mask audit and P10 external dataset: protocol in `preregistration_external.md`.
+- P09 independent mask audit: protocol in `preregistration_external.md`; not needed for this submission (authors' decision, 2026-12-07).
 - Two-coder error analysis from the proposal (sheet and κ script in `error_coding/`, `code/kappa.py`).

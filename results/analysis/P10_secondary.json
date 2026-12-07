@@ -1,0 +1,33 @@
+{
+ "n_images": 1213,
+ "per_class": {
+  "Corn leaf blight": 1052,
+  "Tomato leaf yellow virus": 65,
+  "Corn rust leaf": 40,
+  "Corn Gray leaf spot": 30,
+  "Tomato leaf": 13,
+  "Tomato leaf mosaic virus": 13
+ },
+ "device": "cuda",
+ "mobilenet_v3_small": {
+  "acc_27way": 0.7694971145919208,
+  "acc_mapped6": 0.8354492992580379,
+  "lrr_rate": 0.2954657873042044,
+  "swap_flip_rate": 0.2964138499587799,
+  "acc_27way_sd": 0.023702677489278467
+ },
+ "resnet18": {
+  "acc_27way": 0.7861500412201153,
+  "acc_mapped6": 0.8308326463314097,
+  "lrr_rate": 0.52959604286892,
+  "swap_flip_rate": 0.24282769991755976,
+  "acc_27way_sd": 0.022478232616282606
+ },
+ "efficientnet_b0": {
+  "acc_27way": 0.806265457543281,
+  "acc_mapped6": 0.852926628194559,
+  "lrr_rate": 0.5467436108821104,
+  "swap_flip_rate": 0.22710222588623247,
+  "acc_27way_sd": 0.005542534645992269
+ }
+}

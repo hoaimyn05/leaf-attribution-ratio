@@ -9,7 +9,8 @@ Research code and results for the TAIMMA 2027 submission described in
 | `PREREGISTRATION.md`, `.lock` | Hypotheses, thresholds and analysis plan, hashed before training |
 | `PREREGISTRATION_ADDENDUM.md`, `.lock` | Shortcut tests A1-A4, hashed before the addendum runs |
 | `PROTOCOL_C.md`, `LOCK.json` | Counterfactual validation, augmentation controls, ROAD sensitivity (revision); git tag `protocol-c-lock` |
-| `preregistration_external.md` | Fresh/external validation protocol (P09, P10), not run |
+| `preregistration_external.md` | Fresh/external validation protocol (P09 not run; P10 below) |
+| `PROTOCOL_P10.md`, `LOCK_P10.json` | External validation on FieldPlant (`code/ext_prep.py`, `code/probe_ext.py`, `code/ext_queue.sh`, `code/ext_secondary.py`, `analyze_c.py ext`); git tag `p10-lock` |
 | `REVISION_CHANGELOG.md`, `CLAIM_EVIDENCE.md` | Change log by revision-plan ID and claim-evidence matrix |
 | `code/` | All scripts (run from `code/`) |
 | `data/det`, `data/cls` | Git clones (no checkout) of the original PlantDoc repositories |

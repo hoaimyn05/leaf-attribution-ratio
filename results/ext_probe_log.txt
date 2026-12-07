@@ -1,0 +1,32 @@
+DONE probe ext base mobilenet_v3_small s0 acc 0.735 394s device cuda
+DONE probe ext base mobilenet_v3_small s1 acc 0.777 1058s device cuda
+DONE probe ext base mobilenet_v3_small s2 acc 0.805 1628s device cuda
+DONE probe ext base mobilenet_v3_small s3 acc 0.776 2692s device cuda
+DONE probe ext base mobilenet_v3_small s4 acc 0.755 1816s device cuda
+DONE probe ext base resnet18 s0 acc 0.783 7813s device cuda
+DONE probe ext base resnet18 s1 acc 0.788 3136s device cuda
+DONE probe ext base resnet18 s2 acc 0.751 3469s device cuda
+DONE probe ext base resnet18 s3 acc 0.786 3469s device cuda
+DONE probe ext base resnet18 s4 acc 0.822 1443s device cuda
+DONE probe ext base efficientnet_b0 s0 acc 0.804 1432s device cuda
+DONE probe ext base efficientnet_b0 s1 acc 0.815 1466s device cuda
+      0 [main] bash 1403 dofork: child -1 - forked process 40040 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+./ext_queue.sh: fork: retry: Resource temporarily unavailable
+1022417 [main] bash 1403 dofork: child -1 - forked process 4160 died unexpectedly, retry 0, exit code 0xC000026B, errno 11
+./ext_queue.sh: fork: retry: Resource temporarily unavailable
+skip mobilenet_v3_small s0
+skip mobilenet_v3_small s1
+skip mobilenet_v3_small s2
+skip mobilenet_v3_small s3
+skip mobilenet_v3_small s4
+skip resnet18 s0
+skip resnet18 s1
+skip resnet18 s2
+skip resnet18 s3
+skip resnet18 s4
+skip efficientnet_b0 s0
+skip efficientnet_b0 s1
+DONE probe ext base efficientnet_b0 s2 acc 0.810 3003s device cuda
+DONE probe ext base efficientnet_b0 s3 acc 0.798 5134s device cuda
+skip efficientnet_b0 s4
+ext-done

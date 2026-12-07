@@ -91,6 +91,35 @@ for m, k in [("mobilenet_v3_small", "Mob"), ("resnet18", "Res")]:
     N[f"rsIGbEn{k}"] = f"{r['ig_blur_Enorm_median_correct']:.2f}"
     N[f"rsIGzEn{k}"] = f"{r['ig_zero_Enorm_median_correct']:.2f}"
     N[f"rsGC{k}"] = f"{r['main (imputation, correct)']['scores']['gradcam']:.3f}"
+# ---- P10: FieldPlant external validation ----
+fe = os.path.join(A, "protocolC_ext.json")
+if os.path.exists(fe):
+    X = json.load(open(fe))
+    XS = json.load(open(os.path.join(A, "protocolC_ext_sens.json")))
+    X2 = json.load(open(os.path.join(A, "P10_secondary.json")))
+    N["xN"] = f"{X2['n_images']:,}".replace(",", "{,}")
+    N["xElig"] = f"{X['n_eligible']:,}".replace(",", "{,}")
+    N["xSensN"] = f"{XS['n_eligible']:,}".replace(",", "{,}")
+    for t, k in [("LRR", "L"), ("SWAP", "S")]:
+        cc = X[t]["contrasts"]
+        N[f"x{k}BaseEn"] = ci(cc["base+En_minus_base/auroc"])
+        N[f"x{k}EnE"] = ci(cc["Enorm_minus_E_GC/auroc"])
+        N[f"x{k}EnA"] = ci(cc["Enorm_GC_minus_area/auroc"])
+        N[f"x{k}Prev"] = f"{100 * X[t]['prevalence']:.0f}"
+        N[f"x{k}Pos"] = f"{X[t]['positives_per_run_mean']:.0f}"
+        N[f"x{k}AucEn"] = f"{X[t]['auroc']['gradcam_Enorm']:.2f}"
+        N[f"x{k}AucE"] = f"{X[t]['auroc']['gradcam_E']:.2f}"
+        N[f"x{k}AucA"] = f"{X[t]['auroc']['a']:.2f}"
+        N[f"x{k}AucBase"] = f"{X[t]['auroc']['base']:.2f}"
+        N[f"x{k}AucBaseEn"] = f"{X[t]['auroc']['base+En']:.2f}"
+        for c, kk in [("base+En_minus_base", "BaseEn"), ("Enorm_minus_E_GC", "EnE"), ("Enorm_GC_minus_area", "EnA")]:
+            N[f"xSens{k}{kk}"] = ci(XS[t]["contrasts"][f"{c}/auroc"])
+    for m, k in [("mobilenet_v3_small", "Mob"), ("resnet18", "Res"), ("efficientnet_b0", "Eff")]:
+        N[f"xAcc{k}"] = f"{100 * X2[m]['acc_27way']:.1f}"
+        N[f"xAccSix{k}"] = f"{100 * X2[m]['acc_mapped6']:.1f}"
+        N[f"xLrr{k}"] = f"{100 * X2[m]['lrr_rate']:.0f}"
+        N[f"xFlip{k}"] = f"{100 * X2[m]['swap_flip_rate']:.0f}"
+    N["xMajority"] = f"{100 * max(X2['per_class'].values()) / X2['n_images']:.0f}"
 h = RV["H5_equivalence"]["ci95"]
 N["hFiveCI"] = f"{h[0]:.2f}--{h[1]:.2f}"
 with open(os.path.join(OUT, "numbers_c.tex"), "w") as f:
