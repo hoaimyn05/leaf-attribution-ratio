@@ -21,14 +21,14 @@ Status: **done** = carried out and in the manuscript; **not run** = protocol wri
 
 ## Process evidence
 - `PROTOCOL_C.md`, frozen fits, background bank and tapes hashed in `LOCK.json`
-  (locked_at 2026-12-05T05:03:43+07:00); git commit `9013284`, tag `protocol-c-lock`, made before any
-  protocol-C quantity was computed on the test split. The tag is local until pushed to a public remote.
+  (locked_at 2026-12-05T05:03:43+07:00); git tag `protocol-c-lock` (commit of 2026-12-05 05:03), made before any
+  protocol-C quantity was computed on the test split.
 - The test split had been used for H1–H5 and A1–A4, so protocol C is held out from fitting but not
   fresh data. This is stated in the paper.
 - Deviation 14: under the locked eligibility rule protocol C uses 160 of 220 test images (random-network
   Grad-CAM undefined for some ResNet-18 images). A post-lock sensitivity analysis (215 images) gives the
   same four verdicts and is labelled exploratory.
-- P10: `PROTOCOL_P10.md` (commit `debfd90`), amendment 1 (`d4e82f5`), lock (`c52fa92`, tag `p10-lock`,
+- P10: `PROTOCOL_P10.md` (commit of 2026-12-07 01:10), amendment 1 (01:12), lock (01:13, tag `p10-lock`,
   locked_at 2026-12-07T01:13:51+07:00), all before the first FieldPlant prediction. Results:
   `results/analysis/protocolC_ext.json`, `protocolC_ext_sens.json`, `P10_secondary.json`.
 - Layout for P10 (15-page limit): Table 1 moved to Sect. 4.5, Figs. 1–2 reduced, text tightened and

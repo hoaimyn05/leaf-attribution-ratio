@@ -57,12 +57,12 @@
     `E_norm = 0` by definition), leaving 216 eligible images; it is labelled exploratory in the paper.
     The confirmatory verdicts are taken only from the locked analysis.
 15. **P10 external validation (2026-12-07): class-mapping amendment before prediction.** `PROTOCOL_P10.md`
-    was committed (debfd90) before the FieldPlant archive was opened. Its class mapping was keyed on the
+    was committed (2026-12-07 01:10) before the FieldPlant archive was opened. Its class mapping was keyed on the
     class names shown on the Roboflow page, but the exported XML files use PlantDoc-style names, so it
     matched only 13 images. After seeing the per-label image counts (no image viewed, no prediction),
     the mapping was re-keyed on the export's names with the same one-to-one rule (Amendment 1,
-    d4e82f5); `tomato_blight_leaf` was dropped as ambiguous. P10 was then locked (`LOCK_P10.json`, tag
-    `p10-lock`, c52fa92) before any FieldPlant image was passed to a model. Final set: 1,213 images in
+    committed 01:12); `tomato_blight_leaf` was dropped as ambiguous. P10 was then locked (`LOCK_P10.json`, tag
+    `p10-lock`, 01:13) before any FieldPlant image was passed to a model. Final set: 1,213 images in
     6 classes, 87% corn leaf blight.
 16. **P10 run order.** The 15 FieldPlant probes were run by one queue (`ext_queue.sh`) plus, for a
     time, a second worker on EfficientNet-B0 in reverse order; the second worker was stopped after its
