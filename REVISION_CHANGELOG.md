@@ -34,3 +34,26 @@ Status: **done** = carried out and in the manuscript; **not run** = protocol wri
 - Layout for P10 (15-page limit): Table 1 moved to Sect. 4.5, Figs. 1–2 reduced, text tightened and
   venue names abbreviated in the references; no result was removed.
 - All training and probing ran on CUDA (RTX 4060 Laptop); device recorded in every manifest/log.
+
+## Second revision: lecturer feedback (2026-12-08)
+Feedback file: `Cac_diem_can_sua_bai_Leaf_Attribution_Ratio.docx` (21 points, 4 suggested experiments).
+
+| Point | Change |
+|---|---|
+| 1, 2 | Abstract: no confidence intervals or negative numbers, fewer figures |
+| 3 | Keywords separated by commas |
+| 4, 21 | No semicolons and no dash ranges in prose ("62 to 69%"); generators changed (`make_tables*.py`) |
+| 5 | Contributions as Table 1 plus an explanatory paragraph |
+| 6, 7, 11, 19 | Preprints removed: Noyan and Hughes (PlantVillage now cited via Mohanty), Jaheen, Captum (named with version 0.9.0 in the text) |
+| 8 | Related Work without run-in headers, comparison table (Table 2) |
+| 9 | Data: year and reason for PlantDoc, FieldPlant description (5,170 images, 8,629 boxes, 27 classes) |
+| 10 | Pipeline figure (Fig. 1, TikZ, after the lecturer's draft) at the start of Method |
+| 12 | Results opens with a lead sentence, verdict table, and a paragraph under it |
+| 13 | Short subsection titles without questions, no run-in headers anywhere |
+| 14 | Figures and tables are not grammatical subjects |
+| 15, 16 | Verdict table without negative numbers (direction words), caption of 2 lines, abbreviations moved to the text |
+| 17 | Discussion in four paragraphs: main result, implications for practice, robustness checks, threats to validity and limitations |
+| 18 | Data availability added with the GitHub and Hugging Face links. Funding not added: awaiting the authors' confirmation |
+| 20 | Volume numbers in plain type (`splncs04nb.bst`, a copy of splncs04 with `embolden` disabled) |
+
+Layout (15 pages): ROAD scores merged into the E table, the matched-control table (former Table 6) removed (its contrasts stay in the text), the three non-Grad-CAM E_norm rows removed from the protocol C table, ROAD sensitivity moved into the Discussion, figures reduced. No result changed.

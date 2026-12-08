@@ -73,9 +73,40 @@ L.append("Mean $\\tau$ & \\multicolumn{2}{c}{" + f2(R["H2"]["per_model"][MODELS[
 L += [r"\bottomrule", r"\end{tabular}"]
 open(os.path.join(OUT, "tab_road.tex"), "w").write("\n".join(L))
 
+# ---- Table: E, E_norm and ROAD in one table (baseline + paste) ----
+L = [r"\setlength{\tabcolsep}{4pt}", r"\begin{tabular}{llcccccc}", r"\toprule",
+     r" & & \multicolumn{4}{c}{Baseline} & \multicolumn{2}{c}{Leaf-paste} \\",
+     r"\cmidrule(lr){3-6}\cmidrule(lr){7-8}",
+     r"Model & Method & med.\ $E$ & 95\% CI & med.\ $E_\mathrm{norm}$ & ROAD & med.\ $E$ & med.\ $E_\mathrm{norm}$ \\",
+     r"\midrule"]
+for m in MODELS:
+    h = R["H2"]["per_model"][m]
+    for i, meth in enumerate(METHODS):
+        b = R["E_table"][f"base/{m}/{meth}"]
+        p = R["E_table"][f"paste/{m}/{meth}"]
+        L.append(f"{ML[m] if i == 0 else ''} & {MT[meth]} & {f2(b['median_E'])} & "
+                 f"[{f2(b['median_E_ci'][0])}, {f2(b['median_E_ci'][1])}] & {f2(b['median_Enorm'])} & "
+                 f"{h['road_mean_over_seeds'][meth]:.3f} $\\pm$ {h['road_sd_over_seeds'][meth]:.3f} & "
+                 f"{f2(p['median_E'])} & {f2(p['median_Enorm'])} \\\\")
+    if m != MODELS[-1]:
+        L.append(r"\midrule")
+L += [r"\bottomrule", r"\end{tabular}"]
+open(os.path.join(OUT, "tab_E_road.tex"), "w").write("\n".join(L))
+
 # ---- Table: hypothesis verdicts ----
 h1, h2, h3, h4, h5 = R["H1"], R["H2"], R["H3"], R["H4"], R["H5"]
 hol = R["holm"]
+
+
+def gap_words(g, ci):
+    """Top-minus-bottom quartile gap, written with direction words (no minus sign)."""
+    lead = "top" if g >= 0 else "bottom"
+    sgn = 1 if g >= 0 else -1
+    lo, hi = sorted((sgn * ci[0], sgn * ci[1]))
+
+    def side(v):
+        return f"{abs(v):.1f} {'ahead' if v >= 0 else 'behind'}"
+    return f"{lead} quartile ahead by {abs(g):.1f} pts (95\\% CI from {side(lo)} to {side(hi)})"
 
 
 def yn(b):
@@ -84,16 +115,16 @@ def yn(b):
 
 rows = [
     ("H1", "median $E<1.5$ for $\\geq$1 pair",
-     f"{h1['n_pairs_below_1.5']}/8 pairs; lowest {f2(h1['lowest_median_E'])}",
+     f"{h1['n_pairs_below_1.5']}/8 pairs, lowest {f2(h1['lowest_median_E'])}",
      pv(hol['H1']['p_holm']), yn(h1["confirmed"])),
     ("H2", "mean $\\tau<0.5$ (both models)",
      f"$\\tau$ = {f2(h2['per_model'][MODELS[0]]['mean_tau'])} / {f2(h2['per_model'][MODELS[1]]['mean_tau'])}",
      "--", h2["verdict"]),
-    ("H3", "$\\Delta E\\geq0.3$ and $\\Delta$acc $\\geq-2$ pts, both models",
+    ("H3", "$\\Delta E\\geq0.3$ and an accuracy drop of at most 2 pts, both models",
      " \\newline ".join(f"{ML[m]}: $\\Delta E$ {h3['per_model'][m]['delta_E']:+.2f}, $\\Delta$acc {h3['per_model'][m]['delta_acc_points']:+.1f}" for m in MODELS),
      " \\newline ".join(pv(hol[f'H3/{m}']['p_holm']) for m in MODELS), h3["verdict"]),
-    ("H4", "acc(Q4) $-$ acc(Q1) of $E$ $\\geq$ 8 pts",
-     f"{h4['E']['gap_points']:+.1f} pts, 95\\% CI [{h4['E']['gap_ci'][0]:+.1f}, {h4['E']['gap_ci'][1]:+.1f}]",
+    ("H4", "top $E$ quartile more accurate than the bottom one by $\\geq$ 8 pts",
+     gap_words(h4['E']['gap_points'], h4['E']['gap_ci']),
      pv(hol['H4']['p_holm']), yn(h4["confirmed"])),
     ("H5", "mean over methods of $|\\Delta E|<0.2$",
      f"{f2(h5['mean_abs_diff'])} (per method: " + ", ".join(f"{abs(h5['per_method'][m]['diff_mobilenet_minus_resnet']):.2f}" for m in METHODS) + ")",

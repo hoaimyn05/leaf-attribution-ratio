@@ -15,8 +15,7 @@ N = {}
 # ---- Table: scores for LRR and SWAP ----
 rows = [("a", "Leaf area $a$ only"), ("margin", "Logit margin"), ("center_Enorm", "Centre prior, \\En"),
         ("rand_Enorm", "Random-network Grad-CAM, \\En"), ("gradcam_E", "Grad-CAM, \\E"), ("gradcam_Enorm", "Grad-CAM, \\En"),
-        ("gradcampp_Enorm", "Grad-CAM++, \\En"), ("ig_Enorm", "IG, \\En"), ("occlusion_Enorm", "Occlusion, \\En"),
-        ("base", "Baseline model$^\\dagger$"), ("base+En", "Baseline + Grad-CAM \\En")]
+        ("base","Baseline model$^\\dagger$"), ("base+En", "Baseline + Grad-CAM \\En")]
 L = [r"\setlength{\tabcolsep}{5pt}", r"\begin{tabular}{lcccc}", r"\toprule",
      r" & \multicolumn{2}{c}{LRR} & \multicolumn{2}{c}{SWAP} \\", r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}",
      r"Score & AUROC & AUPRC & AUROC & AUPRC \\", r"\midrule"]
@@ -121,7 +120,7 @@ if os.path.exists(fe):
         N[f"xFlip{k}"] = f"{100 * X2[m]['swap_flip_rate']:.0f}"
     N["xMajority"] = f"{100 * max(X2['per_class'].values()) / X2['n_images']:.0f}"
 h = RV["H5_equivalence"]["ci95"]
-N["hFiveCI"] = f"{h[0]:.2f}--{h[1]:.2f}"
+N["hFiveCI"] = f"{h[0]:.2f} to {h[1]:.2f}"
 with open(os.path.join(OUT, "numbers_c.tex"), "w") as f:
     for k, v in N.items():
         f.write(f"\\newcommand{{\\{k}}}{{{v}}}\n")
