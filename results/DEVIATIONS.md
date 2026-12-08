@@ -70,3 +70,9 @@
     queue then stopped when Windows could not start new processes (`fork: Resource temporarily
     unavailable`) before EfficientNet-B0 s2 and s3; these two were run when the queue was restarted.
     No run was repeated or discarded, and no code or setting changed. Device: CUDA throughout.
+17. **FieldPlant without corn leaf blight (exploratory, post-lock).** At the lecturer's request the
+    protocol C contrasts were recomputed on the 161 FieldPlant images outside corn leaf blight with
+    the frozen validation fits and signs (`code/ext_by_class.py`). Not part of `LOCK_P10.json`; no
+    model was run and no locked file changed. Under the locked eligibility rule only 49 images remain
+    (as few as 4 LRR positives in a run, below the locked minimum of 10), so the uniform rule is
+    reported (156 images).

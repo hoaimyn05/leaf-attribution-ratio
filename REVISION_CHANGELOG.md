@@ -53,7 +53,18 @@ Feedback file: `Cac_diem_can_sua_bai_Leaf_Attribution_Ratio.docx` (21 points, 4 
 | 14 | Figures and tables are not grammatical subjects |
 | 15, 16 | Verdict table without negative numbers (direction words), caption of 2 lines, abbreviations moved to the text |
 | 17 | Discussion in four paragraphs: main result, implications for practice, robustness checks, threats to validity and limitations |
-| 18 | Data availability added with the GitHub and Hugging Face links. Funding not added: awaiting the authors' confirmation |
+| 18 | Data availability added with the GitHub and Hugging Face links. Funding line not added (authors' decision, 2026-12-08) |
 | 20 | Volume numbers in plain type (`splncs04nb.bst`, a copy of splncs04 with `embolden` disabled) |
 
 Layout (15 pages): ROAD scores merged into the E table, the matched-control table (former Table 6) removed (its contrasts stay in the text), the three non-Grad-CAM E_norm rows removed from the protocol C table, ROAD sensitivity moved into the Discussion, figures reduced. No result changed.
+
+### Lecturer's extra experiments (2026-12-08)
+
+| # | Experiment | Status |
+|---|---|---|
+| 1 | Two-coder error analysis and mask audit | Not run (needs human coders). Stated as not run in the threats paragraph |
+| 2 | Five-fold cross-validation on PlantDoc | Not run |
+| 3 | FieldPlant without corn leaf blight | Done, exploratory (`code/ext_by_class.py`, `results/analysis/P10_by_class.json`), no model run. 161 images, accuracy 21 to 26%. Locked rule leaves 49 images with too few positives. With a zero random map counted as uniform (156 images): C1 and C3 hold, C4 fails again, C2 no longer supported. One sentence added to the robustness paragraph of the Discussion |
+| 4 | Lesion masks for about 100 images | Not run (needs manual drawing) |
+
+Layout: the E/ROAD table is scaled to the text width (it was 41 pt too wide), one overfull line in A4 reworded, the leaf-paste sentence in the robustness paragraph shortened. Still 15 pages.

@@ -1,0 +1,396 @@
+{
+ "note": "exploratory, post-lock; frozen validation fits and signs; no model run",
+ "per_class": {
+  "Corn leaf blight": {
+   "n": 1052,
+   "mobilenet_v3_small": {
+    "acc": 0.8539923954372624,
+    "lrr_rate": 0.3038022813688213,
+    "swap_flip_rate": 0.2587690114068441,
+    "median_gc_E": 1.27888145,
+    "median_gc_Enorm": 0.42668053
+   },
+   "resnet18": {
+    "acc": 0.8739543726235741,
+    "lrr_rate": 0.5564638783269962,
+    "swap_flip_rate": 0.2068916349809886,
+    "median_gc_E": 1.16217655,
+    "median_gc_Enorm": 0.22799196500000002
+   },
+   "efficientnet_b0": {
+    "acc": 0.8899239543726236,
+    "lrr_rate": 0.570722433460076,
+    "swap_flip_rate": 0.1872148288973384,
+    "median_gc_E": 1.3486931,
+    "median_gc_Enorm": 0.5559783199999999
+   },
+   "mean3_acc": 0.8726235741444867,
+   "mean3_lrr_rate": 0.47699619771863117,
+   "mean3_swap_flip_rate": 0.21762515842839036,
+   "mean3_median_gc_Enorm": 0.4035502716666666,
+   "median_a": 0.56566885
+  },
+  "Tomato leaf yellow virus": {
+   "n": 65,
+   "mobilenet_v3_small": {
+    "acc": 0.0,
+    "lrr_rate": 0.20615384615384616,
+    "swap_flip_rate": 0.808076923076923,
+    "median_gc_E": 1.53939,
+    "median_gc_Enorm": 0.3333732
+   },
+   "resnet18": {
+    "acc": 0.021538461538461538,
+    "lrr_rate": 0.1723076923076923,
+    "swap_flip_rate": 0.7957692307692308,
+    "median_gc_E": 1.5606169,
+    "median_gc_Enorm": 0.2995993
+   },
+   "efficientnet_b0": {
+    "acc": 0.012307692307692308,
+    "lrr_rate": 0.3076923076923077,
+    "swap_flip_rate": 0.8096153846153846,
+    "median_gc_E": 1.4982461,
+    "median_gc_Enorm": 0.29194373
+   },
+   "mean3_acc": 0.011282051282051281,
+   "mean3_lrr_rate": 0.2287179487179487,
+   "mean3_swap_flip_rate": 0.8044871794871794,
+   "mean3_median_gc_Enorm": 0.30830541,
+   "median_a": 0.32950014
+  },
+  "Tomato leaf": {
+   "n": 13,
+   "mobilenet_v3_small": {
+    "acc": 0.2153846153846154,
+    "lrr_rate": 0.2,
+    "swap_flip_rate": 0.8211538461538461,
+    "median_gc_E": 1.4513925,
+    "median_gc_Enorm": 0.34674463
+   },
+   "resnet18": {
+    "acc": 0.2,
+    "lrr_rate": 0.18461538461538463,
+    "swap_flip_rate": 0.675,
+    "median_gc_E": 1.550869,
+    "median_gc_Enorm": 0.41552815
+   },
+   "efficientnet_b0": {
+    "acc": 0.3384615384615385,
+    "lrr_rate": 0.2923076923076923,
+    "swap_flip_rate": 0.7019230769230769,
+    "median_gc_E": 1.5124432,
+    "median_gc_Enorm": 0.46888903
+   },
+   "mean3_acc": 0.2512820512820513,
+   "mean3_lrr_rate": 0.22564102564102564,
+   "mean3_swap_flip_rate": 0.7326923076923076,
+   "mean3_median_gc_Enorm": 0.41038726999999997,
+   "median_a": 0.3431521
+  },
+  "Corn Gray leaf spot": {
+   "n": 30,
+   "mobilenet_v3_small": {
+    "acc": 0.02666666666666667,
+    "lrr_rate": 0.5933333333333334,
+    "swap_flip_rate": 0.24916666666666668,
+    "median_gc_E": 1.3311675,
+    "median_gc_Enorm": 0.27016182499999997
+   },
+   "resnet18": {
+    "acc": 0.0,
+    "lrr_rate": 0.9466666666666667,
+    "swap_flip_rate": 0.09083333333333334,
+    "median_gc_E": 1.17946615,
+    "median_gc_Enorm": 0.149838685
+   },
+   "efficientnet_b0": {
+    "acc": 0.0,
+    "lrr_rate": 0.98,
+    "swap_flip_rate": 0.1125,
+    "median_gc_E": 1.5084356,
+    "median_gc_Enorm": 0.445426585
+   },
+   "mean3_acc": 0.008888888888888889,
+   "mean3_lrr_rate": 0.84,
+   "mean3_swap_flip_rate": 0.15083333333333335,
+   "mean3_median_gc_Enorm": 0.2884756983333333,
+   "median_a": 0.41973254000000004
+  },
+  "Corn rust leaf": {
+   "n": 40,
+   "mobilenet_v3_small": {
+    "acc": 0.76,
+    "lrr_rate": 0.02,
+    "swap_flip_rate": 0.17125,
+    "median_gc_E": 1.2526801,
+    "median_gc_Enorm": 0.7826376
+   },
+   "resnet18": {
+    "acc": 0.75,
+    "lrr_rate": 0.28,
+    "swap_flip_rate": 0.128125,
+    "median_gc_E": 1.1757753499999999,
+    "median_gc_Enorm": 0.4624959
+   },
+   "efficientnet_b0": {
+    "acc": 0.885,
+    "lrr_rate": 0.14,
+    "swap_flip_rate": 0.1025,
+    "median_gc_E": 1.27701905,
+    "median_gc_Enorm": 0.7775908
+   },
+   "mean3_acc": 0.7983333333333333,
+   "mean3_lrr_rate": 0.1466666666666667,
+   "mean3_swap_flip_rate": 0.13395833333333332,
+   "mean3_median_gc_Enorm": 0.6742414333333334,
+   "median_a": 0.72767855
+  },
+  "Tomato leaf mosaic virus": {
+   "n": 13,
+   "mobilenet_v3_small": {
+    "acc": 0.07692307692307693,
+    "lrr_rate": 0.3230769230769231,
+    "swap_flip_rate": 0.7538461538461538,
+    "median_gc_E": 1.2589736,
+    "median_gc_Enorm": 0.28087303
+   },
+   "resnet18": {
+    "acc": 0.015384615384615385,
+    "lrr_rate": 0.2923076923076923,
+    "swap_flip_rate": 0.6576923076923077,
+    "median_gc_E": 1.3669987,
+    "median_gc_Enorm": 0.32787925
+   },
+   "efficientnet_b0": {
+    "acc": 0.09230769230769231,
+    "lrr_rate": 0.3076923076923077,
+    "swap_flip_rate": 0.7153846153846154,
+    "median_gc_E": 1.4692351,
+    "median_gc_Enorm": 0.5158155
+   },
+   "mean3_acc": 0.06153846153846154,
+   "mean3_lrr_rate": 0.3076923076923077,
+   "mean3_swap_flip_rate": 0.708974358974359,
+   "mean3_median_gc_Enorm": 0.3748559266666667,
+   "median_a": 0.31919643
+  },
+  "non-blight": {
+   "n": 161,
+   "mobilenet_v3_small": {
+    "acc": 0.21739130434782608,
+    "lrr_rate": 0.24099378881987576,
+    "swap_flip_rate": 0.5423913043478261,
+    "median_gc_E": 1.3810383,
+    "median_gc_Enorm": 0.394601105
+   },
+   "resnet18": {
+    "acc": 0.2124223602484472,
+    "lrr_rate": 0.35403726708074534,
+    "swap_flip_rate": 0.47763975155279503,
+    "median_gc_E": 1.3227909,
+    "median_gc_Enorm": 0.29404949
+   },
+   "efficientnet_b0": {
+    "acc": 0.2596273291925466,
+    "lrr_rate": 0.39006211180124223,
+    "swap_flip_rate": 0.4877329192546584,
+    "median_gc_E": 1.4259655,
+    "median_gc_Enorm": 0.46583186
+   },
+   "mean3_acc": 0.2298136645962733,
+   "mean3_lrr_rate": 0.32836438923395445,
+   "mean3_swap_flip_rate": 0.5025879917184265,
+   "mean3_median_gc_Enorm": 0.384827485,
+   "median_a": 0.43879542
+  },
+  "all": {
+   "n": 1213,
+   "mobilenet_v3_small": {
+    "acc": 0.7694971145919208,
+    "lrr_rate": 0.2954657873042045,
+    "swap_flip_rate": 0.2964138499587799,
+    "median_gc_E": 1.2869773,
+    "median_gc_Enorm": 0.424087155
+   },
+   "resnet18": {
+    "acc": 0.7861500412201154,
+    "lrr_rate": 0.52959604286892,
+    "swap_flip_rate": 0.24282769991755976,
+    "median_gc_E": 1.1763564,
+    "median_gc_Enorm": 0.235639155
+   },
+   "efficientnet_b0": {
+    "acc": 0.8062654575432812,
+    "lrr_rate": 0.5467436108821104,
+    "swap_flip_rate": 0.2271022258862325,
+    "median_gc_E": 1.3576858,
+    "median_gc_Enorm": 0.54436382
+   },
+   "mean3_acc": 0.7873042044517725,
+   "mean3_lrr_rate": 0.457268480351745,
+   "mean3_swap_flip_rate": 0.25544792525419074,
+   "mean3_median_gc_Enorm": 0.40136337666666666,
+   "median_a": 0.5448023
+  }
+ },
+ "protocolC_nonblight_locked": {
+  "n_eligible": 49,
+  "classes": {
+   "Corn rust leaf": 20,
+   "Tomato leaf yellow virus": 17,
+   "Tomato leaf mosaic virus": 7,
+   "Tomato leaf": 5
+  },
+  "LRR": {
+   "positives_per_run_mean": 9.333333333333334,
+   "positives_per_run_min": 4,
+   "auroc": {
+    "gradcam_Enorm": 0.8380850915502003,
+    "gradcam_E": 0.7086584157309886,
+    "a": 0.7465489317385361,
+    "margin": 0.5600021823501531,
+    "base": 0.7311255045381564,
+    "base+En": 0.8672819685240146
+   },
+   "contrasts": {
+    "C1_base+En_minus_base": {
+     "estimate": 0.13615646398585823,
+     "ci95": [
+      0.07625953616589054,
+      0.2141252485425628
+     ]
+    },
+    "Enorm_minus_E_GC": {
+     "estimate": 0.12942667581921163,
+     "ci95": [
+      0.050718011174343394,
+      0.21628531580946164
+     ]
+    },
+    "Enorm_GC_minus_area": {
+     "estimate": 0.09153615981166419,
+     "ci95": [
+      0.037057706272312044,
+      0.16267583273734207
+     ]
+    }
+   }
+  },
+  "SWAP": {
+   "positives_per_run_mean": 25.533333333333335,
+   "positives_per_run_min": 23,
+   "auroc": {
+    "gradcam_Enorm": 0.8729721484103579,
+    "gradcam_E": 0.5565780968751627,
+    "a": 0.8648122180406397,
+    "margin": 0.8163355546193412,
+    "base": 0.9121058986466996,
+    "base+En": 0.9354835198831774
+   },
+   "contrasts": {
+    "C2_base+En_minus_base": {
+     "estimate": 0.023377621236477797,
+     "ci95": [
+      0.0077560143585654415,
+      0.04193900855312873
+     ]
+    },
+    "Enorm_minus_E_GC": {
+     "estimate": 0.3163940515351952,
+     "ci95": [
+      0.20230371555012006,
+      0.43021227876124823
+     ]
+    },
+    "Enorm_GC_minus_area": {
+     "estimate": 0.008159930369718182,
+     "ci95": [
+      -0.04642265322099872,
+      0.06777736980210647
+     ]
+    }
+   }
+  }
+ },
+ "protocolC_nonblight_uniform": {
+  "n_eligible": 156,
+  "classes": {
+   "Tomato leaf yellow virus": 65,
+   "Corn rust leaf": 35,
+   "Corn Gray leaf spot": 30,
+   "Tomato leaf": 13,
+   "Tomato leaf mosaic virus": 13
+  },
+  "LRR": {
+   "positives_per_run_mean": 51.86666666666667,
+   "positives_per_run_min": 29,
+   "auroc": {
+    "gradcam_Enorm": 0.787125815589908,
+    "gradcam_E": 0.6486730517061502,
+    "a": 0.6325765087366996,
+    "margin": 0.6922781277046237,
+    "base": 0.7423542574212453,
+    "base+En": 0.8507066587727604
+   },
+   "contrasts": {
+    "C1_base+En_minus_base": {
+     "estimate": 0.10835240135151514,
+     "ci95": [
+      0.07958384256268175,
+      0.1411561353796766
+     ]
+    },
+    "Enorm_minus_E_GC": {
+     "estimate": 0.13845276388375782,
+     "ci95": [
+      0.08357728368926234,
+      0.19964180434065307
+     ]
+    },
+    "Enorm_GC_minus_area": {
+     "estimate": 0.15454930685320845,
+     "ci95": [
+      0.10709955326387775,
+      0.2009818034250558
+     ]
+    }
+   }
+  },
+  "SWAP": {
+   "positives_per_run_mean": 85.73333333333333,
+   "positives_per_run_min": 73,
+   "auroc": {
+    "gradcam_Enorm": 0.7176886824685524,
+    "gradcam_E": 0.5648616368178203,
+    "a": 0.7939369822751696,
+    "margin": 0.8369473966650688,
+    "base": 0.9037167684725114,
+    "base+En": 0.9106060191373153
+   },
+   "contrasts": {
+    "C2_base+En_minus_base": {
+     "estimate": 0.0068892506648039475,
+     "ci95": [
+      -0.0032068233630268366,
+      0.017528057717470607
+     ]
+    },
+    "Enorm_minus_E_GC": {
+     "estimate": 0.15282704565073213,
+     "ci95": [
+      0.07898549901439834,
+      0.22959147791827425
+     ]
+    },
+    "Enorm_GC_minus_area": {
+     "estimate": -0.07624829980661718,
+     "ci95": [
+      -0.11884325507867569,
+      -0.03425943539098411
+     ]
+    }
+   }
+  }
+ }
+}

@@ -119,6 +119,23 @@ if os.path.exists(fe):
         N[f"xLrr{k}"] = f"{100 * X2[m]['lrr_rate']:.0f}"
         N[f"xFlip{k}"] = f"{100 * X2[m]['swap_flip_rate']:.0f}"
     N["xMajority"] = f"{100 * max(X2['per_class'].values()) / X2['n_images']:.0f}"
+# ---- FieldPlant without corn leaf blight (exploratory, ext_by_class.py) ----
+fb = os.path.join(A, "P10_by_class.json")
+if os.path.exists(fb):
+    NB = json.load(open(fb))
+    g = NB["per_class"]["non-blight"]
+    accs = [100 * g[m]["acc"] for m in ["mobilenet_v3_small", "resnet18", "efficientnet_b0"]]
+    N["nbN"] = str(g["n"])
+    N["nbAccLo"] = f"{min(accs):.0f}"
+    N["nbAccHi"] = f"{max(accs):.0f}"
+    lk, un = NB["protocolC_nonblight_locked"], NB["protocolC_nonblight_uniform"]
+    N["nbLockN"] = str(lk["n_eligible"])
+    N["nbLockLPosMin"] = str(lk["LRR"]["positives_per_run_min"])
+    N["nbUniN"] = str(un["n_eligible"])
+    N["nbLBaseEn"] = ci(un["LRR"]["contrasts"]["C1_base+En_minus_base"])
+    N["nbSBaseEn"] = ci(un["SWAP"]["contrasts"]["C2_base+En_minus_base"])
+    N["nbSEnE"] = ci(un["SWAP"]["contrasts"]["Enorm_minus_E_GC"])
+    N["nbSEnA"] = ci(un["SWAP"]["contrasts"]["Enorm_GC_minus_area"])
 h = RV["H5_equivalence"]["ci95"]
 N["hFiveCI"] = f"{h[0]:.2f} to {h[1]:.2f}"
 with open(os.path.join(OUT, "numbers_c.tex"), "w") as f:
