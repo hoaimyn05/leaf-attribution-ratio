@@ -1,0 +1,428 @@
+{
+ "note": "exploratory, post-lock; no model run",
+ "test": {
+  "n_images": 220,
+  "n_eligible": 160,
+  "excluded_any_run_by_reason": {
+   "a_gt_0.98": 4,
+   "random_map_zero": 55,
+   "swap_undefined": 0,
+   "gradcam_map_zero": 0,
+   "gradcampp_map_zero": 0,
+   "ig_map_zero": 0,
+   "occlusion_map_zero": 1
+  },
+  "excluded_by_architecture": {
+   "mobilenet_v3_small": 5,
+   "resnet18": 59,
+   "efficientnet_b0": 4
+  },
+  "random_map_zero_by_architecture": {
+   "mobilenet_v3_small": 0,
+   "resnet18": 55,
+   "efficientnet_b0": 0
+  },
+  "excluded_by_class": {
+   "Tomato Septoria leaf spot": 8,
+   "Bell_pepper leaf": 8,
+   "Corn leaf blight": 6,
+   "Tomato leaf": 5,
+   "Tomato leaf mosaic virus": 4,
+   "Bell_pepper leaf spot": 4,
+   "Tomato mold leaf": 4,
+   "Tomato leaf bacterial spot": 3,
+   "Corn rust leaf": 3,
+   "Tomato Early blight leaf": 2,
+   "Blueberry leaf": 2,
+   "Apple Scab Leaf": 2,
+   "Corn Gray leaf spot": 2,
+   "Potato leaf late blight": 1,
+   "Tomato leaf yellow virus": 1,
+   "Apple rust leaf": 1,
+   "Apple leaf": 1,
+   "Squash Powdery mildew leaf": 1,
+   "Soyabean leaf": 1,
+   "Potato leaf early blight": 1
+  },
+  "eligible_by_class": {
+   "grape leaf": 12,
+   "Peach leaf": 9,
+   "Apple rust leaf": 9,
+   "Tomato leaf late blight": 9,
+   "Cherry leaf": 9,
+   "grape leaf black rot": 8,
+   "Apple leaf": 8,
+   "Blueberry leaf": 8,
+   "Apple Scab Leaf": 8,
+   "Strawberry leaf": 8,
+   "Corn rust leaf": 7,
+   "Tomato Early blight leaf": 7,
+   "Soyabean leaf": 7,
+   "Raspberry leaf": 6,
+   "Tomato leaf mosaic virus": 6,
+   "Bell_pepper leaf spot": 5,
+   "Squash Powdery mildew leaf": 5,
+   "Potato leaf early blight": 5,
+   "Corn leaf blight": 4,
+   "Tomato leaf bacterial spot": 4,
+   "Tomato leaf yellow virus": 4,
+   "Potato leaf late blight": 4,
+   "Tomato leaf": 3,
+   "Tomato Septoria leaf spot": 2,
+   "Tomato mold leaf": 2,
+   "Corn Gray leaf spot": 1
+  },
+  "contrasts": {
+   "C1": {
+    "unweighted": {
+     "estimate": 0.10148861228275119,
+     "ci95_seeds_and_images": [
+      0.05794785554893246,
+      0.1565728232961753
+     ],
+     "ci95_images_only": [
+      0.06281089387297109,
+      0.14714613783495614
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.07966270345331927,
+     "ci95_seeds_and_images": [
+      0.040006401150306,
+      0.12449403704762312
+     ]
+    }
+   },
+   "C2": {
+    "unweighted": {
+     "estimate": 0.0152545039855696,
+     "ci95_seeds_and_images": [
+      0.0007671326274267282,
+      0.03057828903844501
+     ],
+     "ci95_images_only": [
+      0.004750189231119645,
+      0.02666228148300833
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.012458314219711775,
+     "ci95_seeds_and_images": [
+      -0.00026714259947119284,
+      0.02790161845299391
+     ]
+    }
+   },
+   "C3": {
+    "unweighted": {
+     "estimate": 0.16163182747506744,
+     "ci95_seeds_and_images": [
+      0.06305873791791877,
+      0.2519482187376837
+     ],
+     "ci95_images_only": [
+      0.07453938356339247,
+      0.24319148037483163
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.16089805222048004,
+     "ci95_seeds_and_images": [
+      0.04555476568581935,
+      0.29065749716764444
+     ]
+    }
+   },
+   "C4": {
+    "unweighted": {
+     "estimate": 0.008875037575128086,
+     "ci95_seeds_and_images": [
+      -0.056474674672334566,
+      0.07277962125317126
+     ],
+     "ci95_images_only": [
+      -0.04769549139270831,
+      0.06519004006173286
+     ]
+    },
+    "class_weighted": {
+     "estimate": -0.009160387931740788,
+     "ci95_seeds_and_images": [
+      -0.06516882038539135,
+      0.049395441219162915
+     ]
+    }
+   },
+   "C3_LRR": {
+    "unweighted": {
+     "estimate": 0.1695732632765975,
+     "ci95_seeds_and_images": [
+      0.06945666101015781,
+      0.26848190594713567
+     ],
+     "ci95_images_only": [
+      0.08007547907601276,
+      0.2559163583441377
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.21653781698130026,
+     "ci95_seeds_and_images": [
+      0.09970236337685846,
+      0.3206858454344421
+     ]
+    }
+   },
+   "C4_LRR": {
+    "unweighted": {
+     "estimate": 0.17290787224315018,
+     "ci95_seeds_and_images": [
+      0.10361609433198342,
+      0.24850997365323
+     ],
+     "ci95_images_only": [
+      0.11419344328425626,
+      0.23390556724151362
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.13681080624076403,
+     "ci95_seeds_and_images": [
+      0.0779507746357306,
+      0.21113010789205108
+     ]
+    }
+   }
+  },
+  "leaf_removal": {
+   "mobilenet_v3_small": {
+    "retention": 0.13090909090909092,
+    "p_pred_before": 0.605604074680909,
+    "p_pred_after": 0.08857066706609092,
+    "retention_given_correct": 0.13395638629283488
+   },
+   "resnet18": {
+    "retention": 0.12545454545454546,
+    "p_pred_before": 0.6074239384590909,
+    "p_pred_after": 0.07842071829736363,
+    "retention_given_correct": 0.11287988422575977
+   },
+   "efficientnet_b0": {
+    "retention": 0.17363636363636364,
+    "p_pred_before": 0.6848392920963636,
+    "p_pred_after": 0.11408147139309091,
+    "retention_given_correct": 0.17373461012311903
+   }
+  }
+ },
+ "ext": {
+  "n_images": 1213,
+  "n_eligible": 112,
+  "excluded_any_run_by_reason": {
+   "a_gt_0.98": 29,
+   "random_map_zero": 1072,
+   "swap_undefined": 0,
+   "gradcam_map_zero": 0,
+   "gradcampp_map_zero": 0,
+   "ig_map_zero": 0,
+   "occlusion_map_zero": 0
+  },
+  "excluded_by_architecture": {
+   "mobilenet_v3_small": 29,
+   "resnet18": 1101,
+   "efficientnet_b0": 29
+  },
+  "random_map_zero_by_architecture": {
+   "mobilenet_v3_small": 0,
+   "resnet18": 1072,
+   "efficientnet_b0": 0
+  },
+  "excluded_by_class": {
+   "Corn leaf blight": 989,
+   "Tomato leaf yellow virus": 48,
+   "Corn Gray leaf spot": 30,
+   "Corn rust leaf": 20,
+   "Tomato leaf": 8,
+   "Tomato leaf mosaic virus": 6
+  },
+  "eligible_by_class": {
+   "Corn leaf blight": 63,
+   "Corn rust leaf": 20,
+   "Tomato leaf yellow virus": 17,
+   "Tomato leaf mosaic virus": 7,
+   "Tomato leaf": 5
+  },
+  "contrasts": {
+   "C1": {
+    "unweighted": {
+     "estimate": 0.08314031403927691,
+     "ci95_seeds_and_images": [
+      0.032471007704720035,
+      0.1376505363694435
+     ],
+     "ci95_images_only": [
+      0.04179215244157133,
+      0.1338644287997807
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.1166198244014115,
+     "ci95_seeds_and_images": [
+      0.061071417915976485,
+      0.18480110120328688
+     ]
+    }
+   },
+   "C2": {
+    "unweighted": {
+     "estimate": 0.02099489301684676,
+     "ci95_seeds_and_images": [
+      0.0033325404978217315,
+      0.03876332166370235
+     ],
+     "ci95_images_only": [
+      0.006363831858751373,
+      0.036405858442018504
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.021688361937926226,
+     "ci95_seeds_and_images": [
+      -0.005425102919816024,
+      0.04799452174150624
+     ]
+    }
+   },
+   "C3": {
+    "unweighted": {
+     "estimate": 0.2754687689020343,
+     "ci95_seeds_and_images": [
+      0.1604857658403037,
+      0.3918800772984587
+     ],
+     "ci95_images_only": [
+      0.16903485605540486,
+      0.38263041632330774
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.2515601808230793,
+     "ci95_seeds_and_images": [
+      0.1022357728358874,
+      0.38936401660924835
+     ]
+    }
+   },
+   "C4": {
+    "unweighted": {
+     "estimate": -0.024142991512128176,
+     "ci95_seeds_and_images": [
+      -0.08976830771046432,
+      0.03798441889433279
+     ],
+     "ci95_images_only": [
+      -0.0823692442077285,
+      0.02925309896778624
+     ]
+    },
+    "class_weighted": {
+     "estimate": -0.04019875457062683,
+     "ci95_seeds_and_images": [
+      -0.12510879595163338,
+      0.023305648888208644
+     ]
+    }
+   },
+   "C3_LRR": {
+    "unweighted": {
+     "estimate": 0.100149905525311,
+     "ci95_seeds_and_images": [
+      0.03017549511519633,
+      0.17590166789220876
+     ],
+     "ci95_images_only": [
+      0.03935357329832125,
+      0.16602920630984358
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.05850166613359731,
+     "ci95_seeds_and_images": [
+      -0.005091822622182728,
+      0.12339072133579504
+     ]
+    }
+   },
+   "C4_LRR": {
+    "unweighted": {
+     "estimate": 0.13450663633601578,
+     "ci95_seeds_and_images": [
+      0.06505557696471156,
+      0.20512864572610096
+     ],
+     "ci95_images_only": [
+      0.07342242869696075,
+      0.19839225452589032
+     ]
+    },
+    "class_weighted": {
+     "estimate": 0.15262542638139676,
+     "ci95_seeds_and_images": [
+      0.0773993112799349,
+      0.2507943444010426
+     ]
+    }
+   }
+  },
+  "leaf_removal": {
+   "mobilenet_v3_small": {
+    "retention": 0.2954657873042045,
+    "p_pred_before": 0.6386236192178071,
+    "p_pred_after": 0.15489943757675184,
+    "retention_given_correct": 0.3025498178701521
+   },
+   "resnet18": {
+    "retention": 0.52959604286892,
+    "p_pred_before": 0.6272808742519375,
+    "p_pred_after": 0.2531081231991591,
+    "retention_given_correct": 0.5761325503355704
+   },
+   "efficientnet_b0": {
+    "retention": 0.5467436108821104,
+    "p_pred_before": 0.7230053738680957,
+    "p_pred_after": 0.344622445257901,
+    "retention_given_correct": 0.594478527607362
+   }
+  }
+ },
+ "ext_mapped_labels_missing_in_plantdoc": []
+}
+role                        test  train  val  test_eligible_C  fieldplant
+label                                                                    
+Apple Scab Leaf               10     75    8                8           0
+Apple leaf                     9     74    8                8           0
+Apple rust leaf               10     70    8                9           0
+Bell_pepper leaf               8     48    5                0           0
+Bell_pepper leaf spot          9     56    6                5           0
+Blueberry leaf                10     94   10                8           0
+Cherry leaf                    9     42    5                9           0
+Corn Gray leaf spot            3     57    6                1          30
+Corn leaf blight              10    161   18                4        1052
+Corn rust leaf                10     95   11                7          40
+Peach leaf                     9     92   10                9           0
+Potato leaf early blight       6     95   11                5           0
+Potato leaf late blight        5     85   10                4           0
+Raspberry leaf                 6    101   11                6           0
+Soyabean leaf                  8     51    6                7           0
+Squash Powdery mildew leaf     6    113   12                5           0
+Strawberry leaf                8     79    9                8           0
+Tomato Early blight leaf       9     63    7                7           0
+Tomato Septoria leaf spot     10    125   14                2           0
+Tomato leaf                    8     47    5                3          13
+Tomato leaf bacterial spot     7     91   10                4           0
+Tomato leaf late blight        9     90   10                9           0
+Tomato leaf mosaic virus      10     40    4                6          13
+Tomato leaf yellow virus       5     63    7                4          65
+Tomato mold leaf               6     77    8                2           0
+grape leaf                    12     51    6               12           0
+grape leaf black rot           8     50    6                8           0

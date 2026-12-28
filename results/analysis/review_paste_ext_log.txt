@@ -1,0 +1,314 @@
+D:\TAIMMI\code\common.py:57: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:209.)
+  x = torch.as_tensor(np.ascontiguousarray(u8)).to(DEVICE).permute(0, 3, 1, 2).float() / 255.0
+base mobilenet_v3_small 0 {'test_acc': 0.555, 'test_macro_f1': 0.532, 'ext_acc': 0.735, 'ext_acc_mapped6': 0.836, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.417}
+base mobilenet_v3_small 1 {'test_acc': 0.591, 'test_macro_f1': 0.57, 'ext_acc': 0.777, 'ext_acc_mapped6': 0.818, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.433}
+base mobilenet_v3_small 2 {'test_acc': 0.568, 'test_macro_f1': 0.541, 'ext_acc': 0.805, 'ext_acc_mapped6': 0.866, 'ext_acc_nonblight': 0.248, 'ext_macro_recall_mapped6': 0.507}
+base mobilenet_v3_small 3 {'test_acc': 0.618, 'test_macro_f1': 0.605, 'ext_acc': 0.776, 'ext_acc_mapped6': 0.824, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.435}
+base mobilenet_v3_small 4 {'test_acc': 0.586, 'test_macro_f1': 0.574, 'ext_acc': 0.755, 'ext_acc_mapped6': 0.833, 'ext_acc_nonblight': 0.224, 'ext_macro_recall_mapped6': 0.485}
+paste mobilenet_v3_small 0 {'test_acc': 0.605, 'test_macro_f1': 0.58, 'ext_acc': 0.759, 'ext_acc_mapped6': 0.805, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.472}
+paste mobilenet_v3_small 1 {'test_acc': 0.618, 'test_macro_f1': 0.597, 'ext_acc': 0.76, 'ext_acc_mapped6': 0.829, 'ext_acc_nonblight': 0.261, 'ext_macro_recall_mapped6': 0.484}
+paste mobilenet_v3_small 2 {'test_acc': 0.636, 'test_macro_f1': 0.616, 'ext_acc': 0.759, 'ext_acc_mapped6': 0.839, 'ext_acc_nonblight': 0.211, 'ext_macro_recall_mapped6': 0.466}
+paste mobilenet_v3_small 3 {'test_acc': 0.632, 'test_macro_f1': 0.607, 'ext_acc': 0.805, 'ext_acc_mapped6': 0.838, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.45}
+paste mobilenet_v3_small 4 {'test_acc': 0.605, 'test_macro_f1': 0.578, 'ext_acc': 0.732, 'ext_acc_mapped6': 0.807, 'ext_acc_nonblight': 0.23, 'ext_macro_recall_mapped6': 0.461}
+shapepaste mobilenet_v3_small 0 {'test_acc': 0.609, 'test_macro_f1': 0.578, 'ext_acc': 0.758, 'ext_acc_mapped6': 0.824, 'ext_acc_nonblight': 0.137, 'ext_macro_recall_mapped6': 0.404}
+shapepaste mobilenet_v3_small 1 {'test_acc': 0.627, 'test_macro_f1': 0.598, 'ext_acc': 0.754, 'ext_acc_mapped6': 0.808, 'ext_acc_nonblight': 0.18, 'ext_macro_recall_mapped6': 0.403}
+shapepaste mobilenet_v3_small 2 {'test_acc': 0.577, 'test_macro_f1': 0.545, 'ext_acc': 0.712, 'ext_acc_mapped6': 0.783, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.427}
+shapepaste mobilenet_v3_small 3 {'test_acc': 0.609, 'test_macro_f1': 0.591, 'ext_acc': 0.794, 'ext_acc_mapped6': 0.851, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.445}
+shapepaste mobilenet_v3_small 4 {'test_acc': 0.609, 'test_macro_f1': 0.581, 'ext_acc': 0.777, 'ext_acc_mapped6': 0.833, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.456}
+cutmix mobilenet_v3_small 0 {'test_acc': 0.609, 'test_macro_f1': 0.597, 'ext_acc': 0.805, 'ext_acc_mapped6': 0.832, 'ext_acc_nonblight': 0.23, 'ext_macro_recall_mapped6': 0.439}
+cutmix mobilenet_v3_small 1 {'test_acc': 0.568, 'test_macro_f1': 0.537, 'ext_acc': 0.809, 'ext_acc_mapped6': 0.832, 'ext_acc_nonblight': 0.174, 'ext_macro_recall_mapped6': 0.42}
+cutmix mobilenet_v3_small 2 {'test_acc': 0.641, 'test_macro_f1': 0.623, 'ext_acc': 0.823, 'ext_acc_mapped6': 0.85, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.468}
+cutmix mobilenet_v3_small 3 {'test_acc': 0.591, 'test_macro_f1': 0.571, 'ext_acc': 0.829, 'ext_acc_mapped6': 0.857, 'ext_acc_nonblight': 0.261, 'ext_macro_recall_mapped6': 0.501}
+cutmix mobilenet_v3_small 4 {'test_acc': 0.595, 'test_macro_f1': 0.575, 'ext_acc': 0.818, 'ext_acc_mapped6': 0.846, 'ext_acc_nonblight': 0.199, 'ext_macro_recall_mapped6': 0.475}
+base resnet18 0 {'test_acc': 0.6, 'test_macro_f1': 0.579, 'ext_acc': 0.784, 'ext_acc_mapped6': 0.845, 'ext_acc_nonblight': 0.23, 'ext_macro_recall_mapped6': 0.44}
+base resnet18 1 {'test_acc': 0.623, 'test_macro_f1': 0.612, 'ext_acc': 0.788, 'ext_acc_mapped6': 0.839, 'ext_acc_nonblight': 0.211, 'ext_macro_recall_mapped6': 0.438}
+base resnet18 2 {'test_acc': 0.655, 'test_macro_f1': 0.631, 'ext_acc': 0.752, 'ext_acc_mapped6': 0.784, 'ext_acc_nonblight': 0.186, 'ext_macro_recall_mapped6': 0.361}
+base resnet18 3 {'test_acc': 0.632, 'test_macro_f1': 0.616, 'ext_acc': 0.786, 'ext_acc_mapped6': 0.815, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.432}
+base resnet18 4 {'test_acc': 0.632, 'test_macro_f1': 0.612, 'ext_acc': 0.822, 'ext_acc_mapped6': 0.871, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.442}
+paste resnet18 0 {'test_acc': 0.645, 'test_macro_f1': 0.626, 'ext_acc': 0.776, 'ext_acc_mapped6': 0.825, 'ext_acc_nonblight': 0.211, 'ext_macro_recall_mapped6': 0.411}
+paste resnet18 1 {'test_acc': 0.614, 'test_macro_f1': 0.596, 'ext_acc': 0.738, 'ext_acc_mapped6': 0.835, 'ext_acc_nonblight': 0.211, 'ext_macro_recall_mapped6': 0.452}
+paste resnet18 2 {'test_acc': 0.641, 'test_macro_f1': 0.628, 'ext_acc': 0.818, 'ext_acc_mapped6': 0.845, 'ext_acc_nonblight': 0.205, 'ext_macro_recall_mapped6': 0.42}
+paste resnet18 3 {'test_acc': 0.641, 'test_macro_f1': 0.617, 'ext_acc': 0.777, 'ext_acc_mapped6': 0.829, 'ext_acc_nonblight': 0.23, 'ext_macro_recall_mapped6': 0.405}
+paste resnet18 4 {'test_acc': 0.618, 'test_macro_f1': 0.597, 'ext_acc': 0.819, 'ext_acc_mapped6': 0.863, 'ext_acc_nonblight': 0.193, 'ext_macro_recall_mapped6': 0.42}
+shapepaste resnet18 0 {'test_acc': 0.632, 'test_macro_f1': 0.616, 'ext_acc': 0.772, 'ext_acc_mapped6': 0.829, 'ext_acc_nonblight': 0.168, 'ext_macro_recall_mapped6': 0.366}
+shapepaste resnet18 1 {'test_acc': 0.623, 'test_macro_f1': 0.605, 'ext_acc': 0.747, 'ext_acc_mapped6': 0.808, 'ext_acc_nonblight': 0.236, 'ext_macro_recall_mapped6': 0.461}
+shapepaste resnet18 2 {'test_acc': 0.623, 'test_macro_f1': 0.607, 'ext_acc': 0.791, 'ext_acc_mapped6': 0.852, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.431}
+shapepaste resnet18 3 {'test_acc': 0.641, 'test_macro_f1': 0.626, 'ext_acc': 0.749, 'ext_acc_mapped6': 0.801, 'ext_acc_nonblight': 0.224, 'ext_macro_recall_mapped6': 0.424}
+shapepaste resnet18 4 {'test_acc': 0.614, 'test_macro_f1': 0.602, 'ext_acc': 0.777, 'ext_acc_mapped6': 0.815, 'ext_acc_nonblight': 0.18, 'ext_macro_recall_mapped6': 0.403}
+cutmix resnet18 0 {'test_acc': 0.636, 'test_macro_f1': 0.614, 'ext_acc': 0.833, 'ext_acc_mapped6': 0.853, 'ext_acc_nonblight': 0.149, 'ext_macro_recall_mapped6': 0.357}
+cutmix resnet18 1 {'test_acc': 0.582, 'test_macro_f1': 0.567, 'ext_acc': 0.802, 'ext_acc_mapped6': 0.84, 'ext_acc_nonblight': 0.186, 'ext_macro_recall_mapped6': 0.393}
+cutmix resnet18 2 {'test_acc': 0.641, 'test_macro_f1': 0.622, 'ext_acc': 0.794, 'ext_acc_mapped6': 0.829, 'ext_acc_nonblight': 0.242, 'ext_macro_recall_mapped6': 0.409}
+cutmix resnet18 3 {'test_acc': 0.605, 'test_macro_f1': 0.58, 'ext_acc': 0.723, 'ext_acc_mapped6': 0.759, 'ext_acc_nonblight': 0.186, 'ext_macro_recall_mapped6': 0.376}
+cutmix resnet18 4 {'test_acc': 0.645, 'test_macro_f1': 0.628, 'ext_acc': 0.791, 'ext_acc_mapped6': 0.843, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.394}
+base efficientnet_b0 0 {'test_acc': 0.641, 'test_macro_f1': 0.627, 'ext_acc': 0.804, 'ext_acc_mapped6': 0.856, 'ext_acc_nonblight': 0.28, 'ext_macro_recall_mapped6': 0.468}
+base efficientnet_b0 1 {'test_acc': 0.659, 'test_macro_f1': 0.646, 'ext_acc': 0.815, 'ext_acc_mapped6': 0.847, 'ext_acc_nonblight': 0.217, 'ext_macro_recall_mapped6': 0.476}
+base efficientnet_b0 2 {'test_acc': 0.709, 'test_macro_f1': 0.692, 'ext_acc': 0.81, 'ext_acc_mapped6': 0.852, 'ext_acc_nonblight': 0.267, 'ext_macro_recall_mapped6': 0.507}
+base efficientnet_b0 3 {'test_acc': 0.623, 'test_macro_f1': 0.595, 'ext_acc': 0.798, 'ext_acc_mapped6': 0.853, 'ext_acc_nonblight': 0.236, 'ext_macro_recall_mapped6': 0.511}
+base efficientnet_b0 4 {'test_acc': 0.691, 'test_macro_f1': 0.669, 'ext_acc': 0.805, 'ext_acc_mapped6': 0.857, 'ext_acc_nonblight': 0.298, 'ext_macro_recall_mapped6': 0.525}
+paste efficientnet_b0 0 {'test_acc': 0.718, 'test_macro_f1': 0.692, 'ext_acc': 0.772, 'ext_acc_mapped6': 0.836, 'ext_acc_nonblight': 0.248, 'ext_macro_recall_mapped6': 0.517}
+paste efficientnet_b0 1 {'test_acc': 0.664, 'test_macro_f1': 0.644, 'ext_acc': 0.793, 'ext_acc_mapped6': 0.853, 'ext_acc_nonblight': 0.261, 'ext_macro_recall_mapped6': 0.522}
+paste efficientnet_b0 2 {'test_acc': 0.686, 'test_macro_f1': 0.671, 'ext_acc': 0.795, 'ext_acc_mapped6': 0.845, 'ext_acc_nonblight': 0.273, 'ext_macro_recall_mapped6': 0.512}
+paste efficientnet_b0 3 {'test_acc': 0.677, 'test_macro_f1': 0.652, 'ext_acc': 0.784, 'ext_acc_mapped6': 0.829, 'ext_acc_nonblight': 0.273, 'ext_macro_recall_mapped6': 0.522}
+paste efficientnet_b0 4 {'test_acc': 0.691, 'test_macro_f1': 0.669, 'ext_acc': 0.831, 'ext_acc_mapped6': 0.85, 'ext_acc_nonblight': 0.28, 'ext_macro_recall_mapped6': 0.496}
+{
+ "base_mobilenet_v3_small": {
+  "test_acc": [
+   0.5836363636363637,
+   0.021627958642491472
+  ],
+  "test_macro_f1": [
+   0.5640142662079277,
+   0.025996536992797397
+  ],
+  "ext_acc": [
+   0.7694971145919208,
+   0.023702677489278467
+  ],
+  "ext_acc_mapped6": [
+   0.8354492992580379,
+   0.0164186503340539
+  ],
+  "ext_acc_nonblight": [
+   0.21739130434782608,
+   0.017123041928062386
+  ],
+  "ext_macro_recall_mapped6": [
+   0.45527655909785186,
+   0.03423402745040822
+  ]
+ },
+ "paste_mobilenet_v3_small": {
+  "test_acc": [
+   0.619090909090909,
+   0.013298853489388926
+  ],
+  "test_macro_f1": [
+   0.5958360046155896,
+   0.014804802995231535
+  ],
+  "ext_acc": [
+   0.7630667765869744,
+   0.023344418365951917
+  ],
+  "ext_acc_mapped6": [
+   0.8235779060181369,
+   0.014608446122563347
+  ],
+  "ext_acc_nonblight": [
+   0.2248447204968944,
+   0.019797984410570464
+  ],
+  "ext_macro_recall_mapped6": [
+   0.4666151571284651,
+   0.011429103512380015
+  ]
+ },
+ "shapepaste_mobilenet_v3_small": {
+  "test_acc": [
+   0.6063636363636364,
+   0.01616035348602836
+  ],
+  "test_macro_f1": [
+   0.5784574690662518,
+   0.018161410713161505
+  ],
+  "ext_acc": [
+   0.7589447650453421,
+   0.027464353842109338
+  ],
+  "ext_acc_mapped6": [
+   0.8197856553998351,
+   0.022992401546189502
+  ],
+  "ext_acc_nonblight": [
+   0.18633540372670812,
+   0.026642994521151816
+  ],
+  "ext_macro_recall_mapped6": [
+   0.4270373891001268,
+   0.0214422303820761
+  ]
+ },
+ "cutmix_mobilenet_v3_small": {
+  "test_acc": [
+   0.600909090909091,
+   0.023948981586035412
+  ],
+  "test_macro_f1": [
+   0.5806751205497012,
+   0.028680086731561513
+  ],
+  "ext_acc": [
+   0.8166529266281944,
+   0.009024852223184835
+  ],
+  "ext_acc_mapped6": [
+   0.843363561417972,
+   0.010123714053097276
+  ],
+  "ext_acc_nonblight": [
+   0.21614906832298134,
+   0.029238763468173466
+  ],
+  "ext_macro_recall_mapped6": [
+   0.4606178707224335,
+   0.028482777473937966
+  ]
+ },
+ "base_resnet18": {
+  "test_acc": [
+   0.6281818181818182,
+   0.01758098145983066
+  ],
+  "test_macro_f1": [
+   0.6096720825167155,
+   0.017112112111566644
+  ],
+  "ext_acc": [
+   0.786479802143446,
+   0.022200773030783074
+  ],
+  "ext_acc_mapped6": [
+   0.8308326463314097,
+   0.029269881227298955
+  ],
+  "ext_acc_nonblight": [
+   0.21242236024844718,
+   0.014379921618372949
+  ],
+  "ext_macro_recall_mapped6": [
+   0.422663059374086,
+   0.03100639591960638
+  ]
+ },
+ "paste_resnet18": {
+  "test_acc": [
+   0.6318181818181818,
+   0.013173978860172218
+  ],
+  "test_macro_f1": [
+   0.6127161288725779,
+   0.013725129711050735
+  ],
+  "ext_acc": [
+   0.7854905193734543,
+   0.030242870300306694
+  ],
+  "ext_acc_mapped6": [
+   0.8395713107996702,
+   0.013532256902676468
+  ],
+  "ext_acc_nonblight": [
+   0.20993788819875775,
+   0.01204392511159336
+  ],
+  "ext_macro_recall_mapped6": [
+   0.42145632251145554,
+   0.016231132137982527
+  ]
+ },
+ "shapepaste_resnet18": {
+  "test_acc": [
+   0.6263636363636362,
+   0.009270944570168693
+  ],
+  "test_macro_f1": [
+   0.611285603920892,
+   0.008959367799789406
+  ],
+  "ext_acc": [
+   0.7670239076669414,
+   0.016916124687459996
+  ],
+  "ext_acc_mapped6": [
+   0.8211046990931574,
+   0.01787261614895205
+  ],
+  "ext_acc_nonblight": [
+   0.20496894409937888,
+   0.026351805510057665
+  ],
+  "ext_macro_recall_mapped6": [
+   0.4168671801371421,
+   0.03161575132815305
+  ]
+ },
+ "cutmix_resnet18": {
+  "test_acc": [
+   0.6218181818181818,
+   0.024629485789352867
+  ],
+  "test_macro_f1": [
+   0.6021013521691495,
+   0.024178472428461252
+  ],
+  "ext_acc": [
+   0.7886232481450947,
+   0.03614456515718323
+  ],
+  "ext_acc_mapped6": [
+   0.8250618301731244,
+   0.03376790498542275
+  ],
+  "ext_acc_nonblight": [
+   0.19627329192546583,
+   0.03157332925997226
+  ],
+  "ext_macro_recall_mapped6": [
+   0.38572227096941925,
+   0.01794216358808715
+  ]
+ },
+ "base_efficientnet_b0": {
+  "test_acc": [
+   0.6645454545454544,
+   0.03167500252760792
+  ],
+  "test_macro_f1": [
+   0.6457441886310883,
+   0.033285939280157696
+  ],
+  "ext_acc": [
+   0.806265457543281,
+   0.005542534645992269
+  ],
+  "ext_acc_mapped6": [
+   0.852926628194559,
+   0.0037088942717896276
+  ],
+  "ext_acc_nonblight": [
+   0.2596273291925466,
+   0.029238763468173466
+  ],
+  "ext_macro_recall_mapped6": [
+   0.4973103734035293,
+   0.021839146609691124
+  ]
+ },
+ "paste_efficientnet_b0": {
+  "test_acc": [
+   0.6872727272727273,
+   0.0180449393102538
+  ],
+  "test_macro_f1": [
+   0.6656280265282225,
+   0.016827280688643045
+  ],
+  "ext_acc": [
+   0.794888705688376,
+   0.019829574777738383
+  ],
+  "ext_acc_mapped6": [
+   0.8427040395713108,
+   0.008869894579596214
+  ],
+  "ext_acc_nonblight": [
+   0.2670807453416149,
+   0.011110896782607651
+  ],
+  "ext_macro_recall_mapped6": [
+   0.5141035390465049,
+   0.009693423564211968
+  ]
+ }
+}

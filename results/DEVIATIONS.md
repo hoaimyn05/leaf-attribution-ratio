@@ -76,3 +76,19 @@
     model was run and no locked file changed. Under the locked eligibility rule only 49 images remain
     (as few as 4 LRR positives in a run, below the locked minimum of 10), so the uniform rule is
     reported (156 images).
+18. **Reviewer analyses for the camera-ready version (exploratory, post-lock, 2026-12-28/29).** After
+    acceptance with minor revision, the following were added at the reviewers' request. No locked file,
+    rule, threshold or verdict changed.
+    - `code/review_stats.py`: exclusion counts by reason, architecture and class; the C1 to C4
+      contrasts with a two-level bootstrap (seeds within architecture, then images, B = 2000) and
+      with a class-weighted AUROC (weight 1/n_class, B = 500); leaf-removal retention reported
+      separately from confidence. With class weighting, C2 loses support on both data sets
+      (PlantDoc +0.012 [−0.000, +0.028], FieldPlant +0.022 [−0.005, +0.048]); all other verdicts are unchanged.
+    - `code/review_paste_ext.py`: inference only, on CUDA, of every leaf-paste, shape-matched paste
+      and CutMix checkpoint on the PlantDoc test split and on unmodified FieldPlant images
+      (accuracy, macro-F1, per-class recall, confusion matrices). Leaf-paste changes FieldPlant
+      accuracy by at most 1.1 points.
+    - `code/review_fig_cases.py`: Fig. 2 of the paper (three ResNet-18 seed-0 examples); the
+      recomputed swap flips match the stored values.
+    - The preregistered mask audit (item P09) and the two-coder error analysis (item 7) remain not
+      run and are now named as deviations in the paper itself.

@@ -68,3 +68,21 @@ Layout (15 pages): ROAD scores merged into the E table, the matched-control tabl
 | 4 | Lesion masks for about 100 images | Not run (needs manual drawing) |
 
 Layout: the E/ROAD table is scaled to the text width (it was 41 pt too wide), one overfull line in A4 reworded, the leaf-paste sentence in the robustness paragraph shortened. Still 15 pages.
+
+## Camera-ready revision after acceptance (reviewers' minor revision, 2026-12-28/29)
+
+Point-by-point answers are in `paper/RESPONSE_TO_REVIEWERS.md`. The supplement is `SUPPLEMENT.md` (built by `code/make_supplement.py`). The new analyses are exploratory (`results/DEVIATIONS.md` item 18).
+
+| Request | What was done | Where |
+|---|---|---|
+| Full definition of E and E_norm | Domain, uniform map, union of overlapping boxes, full-frame and zero maps, worked example at a = 0.59 | Sect. 4.3 |
+| Exclusions by class, model and method | 60 of 220 test and 1,101 of 1,213 FieldPlant images, by reason, architecture and class | Sect. 5.7, Table 3, Supplement S4 |
+| Timeline, grouped split, FieldPlant audit | Lock dates; near-duplicate grouping; FieldPlant filtering counts and class table | Sect. 3, 4.5, Table 3, Supplement S8 |
+| Causal isolation and retention against accuracy | Box composites named as a limit; retention, confidence and accuracy reported separately; no lesion-localisation reading | Sect. 5.6, 6, Supplement S6 |
+| Robust statistics | Two-level bootstrap and class-weighted AUROC | Sect. 6, Supplement S5 |
+| Leaf-paste ablation | Matched settings; leaf skill separated from background reliance; unmodified FieldPlant accuracy; per-class recall and confusion | Sect. 5.7, Supplement S7 |
+| Reproducibility and figures | Pointers to identifiers and settings; deviations named; new Fig. 2 with a high-E_norm image that flips | Sect. 5, 6, Supplement S9 |
+| Modest analytical contribution; H3 threshold | Stated in Sect. 1; reason for keeping 0.3 in Sect. 5.3 | Sect. 1, 5.3 |
+| Summary table of verdicts | Table 4 with all 13 verdicts and a practical reading; H1 to H5 details moved to Supplement Table S1 | Sect. 5 |
+| Data counts, data table, Fig. 1, notation, conclusion | 2,552 against 2,536 in the abstract; Table 3; larger Fig. 1 font; abbreviations defined at first use; practical implications without deployment claims | Abstract, Sect. 3, 4, 7 |
+| Page limit | Fig. H4, the shortcut table and the verdict-rule table moved to the supplement; still 15 pages | |
